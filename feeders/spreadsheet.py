@@ -48,7 +48,9 @@ def read_sheet(content: bytes, title: str) -> list[dict[str, str]]:
                 node.get("Id"): node.get("Target", "")
                 for node in _part(archive, "xl/_rels/workbook.xml.rels")
             }
-            strings = [_text(i) for i in _part(archive, "xl/sharedStrings.xml")]
+            shared = "xl/sharedStrings.xml"  # A valid file may keep every text in its cell.
+            present = shared in archive.namelist()
+            strings = [_text(i) for i in _part(archive, shared)] if present else []
             sheet = _part(archive, f"xl/{targets[sheets[title]]}")
     except (zipfile.BadZipFile, KeyError, ElementTree.ParseError) as error:
         raise FeedError(f"not a readable spreadsheet: {error}") from error
@@ -59,6 +61,8 @@ def read_sheet(content: bytes, title: str) -> list[dict[str, str]]:
         cells = {}
         for cell in row:
             value = next((v.text for v in cell if v.tag.endswith("}v")), None)
+            if cell.get("t") == "inlineStr":
+                value = _text(cell)
             if value is not None:
                 column = re.sub(r"\d", "", cell.get("r", ""))
                 cells[column] = strings[int(value)] if cell.get("t") == "s" else value
