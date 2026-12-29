@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feeders"
+version = "0.1.0"
+description = "Free official macro and market data, one module for each source"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas"]
+yahoo = ["yfinance"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["feeders", "feeders.sources"]
+
+[tool.setuptools.package-data]
+feeders = ["*.csv"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

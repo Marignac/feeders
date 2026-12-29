@@ -1,0 +1,2779 @@
+symbol,name,group
+ES=F,E-mini S&P 500,future
+NQ=F,E-mini Nasdaq-100,future
+YM=F,E-mini Dow,future
+RTY=F,E-mini Russell 2000,future
+MES=F,Micro E-mini S&P 500,future
+EMD=F,E-mini S&P MidCap 400,future
+NKD=F,"Nikkei 225, in dollars",future
+NIY=F,"Nikkei 225, in yen",future
+ZT=F,2-year Treasury note,future
+Z3N=F,3-year Treasury note,future
+ZF=F,5-year Treasury note,future
+ZN=F,10-year Treasury note,future
+TN=F,Ultra 10-year Treasury note,future
+ZB=F,Treasury bond,future
+UB=F,Ultra Treasury bond,future
+ZQ=F,30-day federal funds,future
+SR1=F,One-month SOFR,future
+SR3=F,Three-month SOFR,future
+6E=F,Euro,future
+6J=F,Japanese yen,future
+6B=F,British pound,future
+6A=F,Australian dollar,future
+6C=F,Canadian dollar,future
+6S=F,Swiss franc,future
+6N=F,New Zealand dollar,future
+6M=F,Mexican peso,future
+6L=F,Brazilian real,future
+6Z=F,South African rand,future
+CL=F,WTI crude oil,future
+BZ=F,"Brent crude oil, last day financial",future
+NG=F,Natural gas,future
+HO=F,Heating oil,future
+RB=F,RBOB gasoline,future
+MCL=F,Micro WTI crude oil,future
+QM=F,E-mini crude oil,future
+TTF=F,Dutch TTF natural gas,future
+MTF=F,"Coal, API2 Rotterdam",future
+GC=F,Gold,future
+SI=F,Silver,future
+HG=F,Copper,future
+PL=F,Platinum,future
+PA=F,Palladium,future
+ALI=F,Aluminum,future
+MGC=F,Micro gold,future
+SIL=F,Micro silver,future
+HRC=F,Hot-rolled coil steel,future
+ZC=F,Corn,future
+ZS=F,Soybeans,future
+ZW=F,Chicago wheat,future
+KE=F,Kansas City wheat,future
+ZL=F,Soybean oil,future
+ZM=F,Soybean meal,future
+ZO=F,Oats,future
+ZR=F,Rough rice,future
+LE=F,Live cattle,future
+HE=F,Lean hogs,future
+GF=F,Feeder cattle,future
+KC=F,Coffee,future
+SB=F,Sugar no. 11,future
+CC=F,Cocoa,future
+CT=F,Cotton,future
+OJ=F,Orange juice,future
+DC=F,Class III milk,future
+CB=F,Butter,future
+LBR=F,Lumber,future
+BTC=F,Bitcoin,future
+ETH=F,Ether,future
+^GSPC,S&P 500,index
+^NDX,Nasdaq 100,index
+^IXIC,,index
+^DJI,Dow Jones,index
+^RUT,Russell 2000,index
+^VIX,"VIX, 30 days",index
+^VVIX,"VVIX, vol of VIX",index
+^MOVE,"MOVE, Treasuries",index
+^SOX,,index
+^GSPTSE,S&P/TSX,index
+^BVSP,Bovespa,index
+^MXX,IPC Mexico,index
+^STOXX50E,Euro Stoxx 50,index
+^STOXX,,index
+^GDAXI,DAX,index
+^FCHI,CAC 40,index
+^FTSE,FTSE 100,index
+^SSMI,SMI,index
+^AEX,AEX,index
+^IBEX,IBEX 35,index
+FTSEMIB.MI,FTSE MIB,index
+^OMX,OMX Stockholm 30,index
+^OMXC25,OMX Copenhagen 25,index
+^OMXH25,OMX Helsinki 25,index
+^BFX,BEL 20,index
+^ATX,ATX,index
+^N225,Nikkei 225,index
+^HSI,Hang Seng,index
+^HSCE,,index
+000001.SS,Shanghai Composite,index
+000300.SS,,index
+399001.SZ,,index
+^KS11,KOSPI,index
+^TWII,TAIEX,index
+^AXJO,S&P/ASX 200,index
+^NZ50,S&P/NZX 50,index
+^STI,Straits Times,index
+^NSEI,Nifty 50,index
+^BSESN,,index
+^JKSE,Jakarta Composite,index
+^KLSE,FTSE Malaysia KLCI,index
+^TA125.TA,TA-125,index
+^V2TX,,index
+DX-Y.NYB,Dollar index,index
+^IRX,"3-month bill, discount",yield
+^FVX,5-year yield,yield
+^TNX,10-year yield,yield
+^TYX,30-year yield,yield
+EURUSD=X,EUR/USD,fx
+GBPUSD=X,GBP/USD,fx
+AUDUSD=X,AUD/USD,fx
+NZDUSD=X,,fx
+JPY=X,,fx
+CHF=X,,fx
+CAD=X,,fx
+SEK=X,,fx
+NOK=X,,fx
+DKK=X,,fx
+PLN=X,,fx
+CZK=X,,fx
+HUF=X,,fx
+TRY=X,,fx
+ZAR=X,,fx
+MXN=X,,fx
+BRL=X,,fx
+CLP=X,,fx
+COP=X,,fx
+INR=X,,fx
+CNY=X,,fx
+CNH=X,,fx
+HKD=X,,fx
+SGD=X,,fx
+KRW=X,,fx
+TWD=X,,fx
+THB=X,,fx
+IDR=X,,fx
+MYR=X,,fx
+PHP=X,,fx
+ILS=X,,fx
+EURCHF=X,EUR/CHF,fx
+EURGBP=X,,fx
+EURJPY=X,,fx
+EURSEK=X,,fx
+EURNOK=X,,fx
+GBPCHF=X,,fx
+GBPJPY=X,,fx
+CHFJPY=X,,fx
+AUDJPY=X,,fx
+SHY,iShares 1-3 Year Treasury Bond ETF,etf-bonds
+IEI,iShares 3-7 Year Treasury Bond ETF,etf-bonds
+IEF,iShares 7-10 Year Treasury Bond ETF,etf-bonds
+TLH,iShares 10-20 Year Treasury Bond ETF,etf-bonds
+TLT,iShares 20+ Year Treasury Bond ETF,etf-bonds
+GOVT,iShares U.S. Treasury Bond ETF,etf-bonds
+BIL,SPDR Bloomberg Barclays 1-3 Month T-Bill ETF,etf-bonds
+SHV,iShares Short Treasury Bond ETF,etf-bonds
+SGOV,iShares 0-3 Month Treasury Bond ETF,etf-bonds
+TIP,iShares TIPS Bond ETF,etf-bonds
+VTIP,Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares,etf-bonds
+STIP,iShares 0-5 Year TIPS Bond ETF,etf-bonds
+SCHP,Schwab U.S. TIPS ETF,etf-bonds
+AGG,iShares Core U.S. Aggregate Bond ETF,etf-bonds
+BND,Vanguard Total Bond Market Index Fund ETF Shares,etf-bonds
+BSV,Vanguard Short-Term Bond Index Fund ETF Shares,etf-bonds
+BIV,Vanguard Intermediate-Term Bond Index Fund ETF Shares,etf-bonds
+BLV,Vanguard Long-Term Bond Index Fund ETF Shares,etf-bonds
+MBB,iShares MBS ETF,etf-bonds
+VMBS,Vanguard Mortgage-Backed Securities Index Fund ETF Shares,etf-bonds
+LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,etf-bonds
+VCIT,Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares,etf-bonds
+VCSH,Vanguard Short-Term Corporate Bond Index Fund ETF Shares,etf-bonds
+VCLT,Vanguard Long-Term Corporate Bond Index Fund ETF Shares,etf-bonds
+IGSB,iShares 1-5 Year Investment Grade Corporate Bond ETF,etf-bonds
+HYG,iShares iBoxx $ High Yield Corporate Bond ETF,etf-bonds
+JNK,SPDR Bloomberg Barclays High Yield Bond ETF,etf-bonds
+SHYG,iShares 0-5 Year High Yield Corporate Bond ETF,etf-bonds
+USHY,iShares Broad USD High Yield Corporate Bond ETF,etf-bonds
+SJNK,SPDR Bloomberg Barclays Short Term High Yield Bond ETF,etf-bonds
+ANGL,VanEck Vectors Fallen Angel High Yield Bond ETF,etf-bonds
+FALN,iShares Fallen Angels USD Bond ETF,etf-bonds
+BKLN,Invesco Senior Loan ETF,etf-bonds
+SRLN,SPDR Blackstone Senior Loan ETF,etf-bonds
+FLOT,iShares Floating Rate Bond ETF,etf-bonds
+EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF,etf-bonds
+PCY,Invesco Emerging Markets Sovereign Debt ETF,etf-bonds
+EMLC,VanEck Vectors J.P. Morgan EM Local Currency Bond ETF,etf-bonds
+VWOB,Vanguard Emerging Markets Government Bond Index Fund ETF Shares,etf-bonds
+BNDX,Vanguard Total International Bond Index Fund ETF Shares,etf-bonds
+IGOV,iShares International Treasury Bond ETF,etf-bonds
+BWX,SPDR Bloomberg Barclays International Treasury Bond ETF,etf-bonds
+MUB,iShares National Muni Bond ETF,etf-bonds
+CWB,SPDR Bloomberg Barclays Convertible Securities ETF,etf-bonds
+PFF,iShares Preferred and Income Securities ETF,etf-bonds
+SPY,SPDR S&P 500 ETF Trust,etf-equity
+VOO,Vanguard S&P 500 ETF,etf-equity
+IVV,iShares Core S&P 500 ETF,etf-equity
+VTI,Vanguard Total Stock Market Index Fund ETF Shares,etf-equity
+QQQ,Invesco QQQ Trust,etf-equity
+IWM,iShares Russell 2000 ETF,etf-equity
+DIA,SPDR Dow Jones Industrial Average ETF Trust,etf-equity
+MDY,SPDR S&P MIDCAP 400 ETF Trust,etf-equity
+RSP,Invesco S&P 500 Equal Weight ETF,etf-equity
+VTV,Vanguard Value Index Fund ETF Shares,etf-equity
+VUG,Vanguard Growth Index Fund ETF Shares,etf-equity
+IWD,iShares Russell 1000 Value ETF,etf-equity
+IWF,iShares Russell 1000 Growth ETF,etf-equity
+MTUM,iShares MSCI USA Momentum Factor ETF,etf-equity
+QUAL,iShares MSCI USA Quality Factor ETF,etf-equity
+USMV,iShares MSCI USA Min Vol Factor ETF,etf-equity
+VLUE,iShares MSCI USA Value Factor ETF,etf-equity
+SIZE,iShares MSCI USA Size Factor ETF,etf-equity
+XLB,Materials Select Sector SPDR Fund,etf-equity
+XLC,Communication Services Select Sector SPDR Fund,etf-equity
+XLE,Energy Select Sector SPDR Fund,etf-equity
+XLF,Financial Select Sector SPDR Fund,etf-equity
+XLI,Industrial Select Sector SPDR Fund,etf-equity
+XLK,Technology Select Sector SPDR Fund,etf-equity
+XLP,Consumer Staples Select Sector SPDR Fund,etf-equity
+XLRE,The Real Estate Select Sector SPDR Fund,etf-equity
+XLU,Utilities Select Sector SPDR Fund,etf-equity
+XLV,Health Care Select Sector SPDR Fund,etf-equity
+XLY,Consumer Discretionary Select Sector SPDR Fund,etf-equity
+SMH,VanEck Vectors Semiconductor ETF,etf-equity
+KRE,SPDR S&P Regional Banking ETF,etf-equity
+XBI,SPDR S&P Biotech ETF,etf-equity
+ITB,iShares U.S. Home Construction ETF,etf-equity
+VNQ,Vanguard Real Estate Index Fund ETF Shares,etf-equity
+VEA,Vanguard FTSE Developed Markets Index Fund ETF Shares,etf-equity
+VWO,Vanguard FTSE Emerging Markets Index Fund ETF Shares,etf-equity
+EFA,iShares MSCI EAFE ETF,etf-equity
+EEM,iShares MSCI Emerging Markets ETF,etf-equity
+ACWI,iShares MSCI ACWI ETF,etf-equity
+VT,Vanguard Total World Stock Index Fund ETF Shares,etf-equity
+EWA,iShares MSCI Australia ETF,etf-equity
+EWC,iShares MSCI Canada ETF,etf-equity
+EWG,iShares MSCI Germany ETF,etf-equity
+EWH,iShares MSCI Hong Kong ETF,etf-equity
+EWI,iShares MSCI Italy ETF,etf-equity
+EWJ,iShares MSCI Japan ETF,etf-equity
+EWL,iShares MSCI Switzerland ETF,etf-equity
+EWP,iShares MSCI Spain ETF,etf-equity
+EWQ,iShares MSCI France ETF,etf-equity
+EWT,iShares MSCI Taiwan ETF,etf-equity
+EWU,iShares MSCI United Kingdom ETF,etf-equity
+EWY,iShares MSCI South Korea ETF,etf-equity
+EWZ,iShares MSCI Brazil ETF,etf-equity
+EWW,iShares MSCI Mexico ETF,etf-equity
+EZA,iShares MSCI South Africa ETF,etf-equity
+FXI,iShares China Large-Cap ETF,etf-equity
+MCHI,iShares MSCI China ETF,etf-equity
+INDA,iShares MSCI India ETF,etf-equity
+VGK,Vanguard FTSE Europe Index Fund ETF Shares,etf-equity
+EZU,iShares MSCI Eurozone ETF,etf-equity
+VWRL.SW,Vanguard FTSE All-World UCITS ETF,etf-equity
+CSSMI.SW,iShares SMI ETF (CH),etf-equity
+CHSPI.SW,iShares Core SPI ETF (CH),etf-equity
+GLD,SPDR Gold Shares,etf-commodities
+IAU,iShares Gold Trust,etf-commodities
+SLV,iShares Silver Trust,etf-commodities
+PPLT,Aberdeen Standard Physical Platinum Shares ETF,etf-commodities
+PALL,Aberdeen Standard Physical Palladium Shares ETF,etf-commodities
+CPER,"United States Copper Index Fund, LP",etf-commodities
+USO,"United States Oil Fund, LP",etf-commodities
+BNO,"United States Brent Oil Fund, LP",etf-commodities
+UNG,"United States Natural Gas Fund, LP",etf-commodities
+DBC,Invesco DB Commodity Index Tracking Fund,etf-commodities
+PDBC,Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF,etf-commodities
+GSG,iShares S&P GSCI Commodity-Indexed Trust,etf-commodities
+DBA,Invesco DB Agriculture Fund,etf-commodities
+CORN,Teucrium Corn Fund,etf-commodities
+WEAT,Teucrium Wheat,etf-commodities
+SOYB,Teucrium Soybean,etf-commodities
+UUP,Invesco DB US Dollar Index Bullish Fund,etf-fx
+FXE,Invesco CurrencyShares Euro Currency Trust,etf-fx
+FXY,Invesco CurrencyShares Japanese Yen Trust,etf-fx
+FXB,Invesco CurrencyShares British Pound Sterling Trust,etf-fx
+FXF,Invesco CurrencyShares Swiss Franc Trust,etf-fx
+FXA,Invesco CurrencyShares Australian Dollar Trust,etf-fx
+FXC,Invesco CurrencyShares Canadian Dollar Trust,etf-fx
+BTC-USD,Bitcoin,crypto
+ETH-USD,Ether,crypto
+NESN.SW,,switzerland-20
+ROP.SW,,switzerland-20
+NOVN.SW,,switzerland-20
+CFR.SW,,switzerland-20
+ZURN.SW,,switzerland-20
+UBSG.SW,,switzerland-20
+ABBN.SW,,switzerland-20
+LONN.SW,,switzerland-20
+SIKA.SW,,switzerland-20
+ALC.SW,,switzerland-20
+GIVN.SW,,switzerland-20
+HOLN.SW,,switzerland-20
+SCMN.SW,,switzerland-20
+PGHN.SW,,switzerland-20
+SREN.SW,,switzerland-20
+SOON.SW,,switzerland-20
+GEBN.SW,,switzerland-20
+SLHN.SW,,switzerland-20
+LOGN.SW,,switzerland-20
+KNIN.SW,,switzerland-20
+MMM,3M Company,dow-30
+AXP,American Express Company,dow-30
+AMGN,Amgen Inc.,dow-30
+AMZN,"Amazon.com, Inc.",dow-30
+AAPL,Apple Inc.,dow-30
+BA,The Boeing Company,dow-30
+CAT,Caterpillar Inc.,dow-30
+CVX,Chevron Corporation,dow-30
+CSCO,"Cisco Systems, Inc.",dow-30
+KO,Coca-Cola Company,dow-30
+DIS,Walt Disney Company,dow-30
+GS,"The Goldman Sachs Group, Inc.",dow-30
+HD,"Home Depot, Inc.",dow-30
+HON,Honeywell International Inc.,dow-30
+IBM,International Business Machines Corporation,dow-30
+JNJ,Johnson & Johnson,dow-30
+JPM,JPMorgan Chase & Co.,dow-30
+MCD,McDonald's Corporation,dow-30
+MRK,"Merck & Co., Inc.",dow-30
+MSFT,Microsoft Corporation,dow-30
+NKE,"Nike, Inc.",dow-30
+NVDA,NVIDIA Corporation,dow-30
+PG,The Procter & Gamble Company,dow-30
+CRM,"Salesforce, Inc.",dow-30
+SHW,Sherwin-Williams Company,dow-30
+TRV,"Travelers Companies, Inc.",dow-30
+UNH,UnitedHealth Group Incorporated,dow-30
+VZ,Verizon Communications Inc.,dow-30
+V,Visa Inc.,dow-30
+WMT,Walmart Inc.,dow-30
+ADS.DE,adidas AG,euro-stoxx-50
+ADYEN.AS,Adyen N.V.,euro-stoxx-50
+AD.AS,Koninklijke Ahold Delhaize N.V.,euro-stoxx-50
+AI.PA,L'Air Liquide S.A.,euro-stoxx-50
+AIR.PA,Airbus SE,euro-stoxx-50
+ALV.DE,Allianz SE,euro-stoxx-50
+ABI.BR,Anheuser Busch Inbev SA NV,euro-stoxx-50
+ARGX.BR,argenx SE,euro-stoxx-50
+ASML.AS,ASML Holding N.V.,euro-stoxx-50
+CS.PA,AXA SA,euro-stoxx-50
+BAS.DE,BASF SE,euro-stoxx-50
+BAYN.DE,Bayer Aktiengesellschaft,euro-stoxx-50
+BBVA.MC,"Banco Bilbao Vizcaya Argentaria, S.A.",euro-stoxx-50
+SAN.MC,"Banco Santander, S.A.",euro-stoxx-50
+BMW.DE,Bayerische Motoren Werke AG,euro-stoxx-50
+BNP.PA,BNP Paribas,euro-stoxx-50
+BN.PA,Danone S.A.,euro-stoxx-50
+DBK.DE,Deutsche Bank Aktiengesellschaft,euro-stoxx-50
+DB1.DE,Deutsche Borse AG,euro-stoxx-50
+DHL.DE,DHL AG,euro-stoxx-50
+DTE.DE,Deutsche Telekom AG,euro-stoxx-50
+ENEL.MI,Enel SpA,euro-stoxx-50
+ENI.MI,Eni S.p.A.,euro-stoxx-50
+EL.PA,EssilorLuxottica Societe anonyme,euro-stoxx-50
+RACE.MI,Ferrari N.V.,euro-stoxx-50
+RMS.PA,Hermes International Societe en commandite par actions,euro-stoxx-50
+IBE.MC,"Iberdrola, S.A.",euro-stoxx-50
+ITX.MC,"Industria de Diseno Textil, S.A.",euro-stoxx-50
+IFX.DE,Infineon Technologies AG,euro-stoxx-50
+INGA.AS,ING Groep N.V.,euro-stoxx-50
+ISP.MI,Intesa Sanpaolo S.p.A.,euro-stoxx-50
+OR.PA,L'Oreal S.A.,euro-stoxx-50
+MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Societe Europeenne",euro-stoxx-50
+MBG.DE,Mercedes-Benz Group AG,euro-stoxx-50
+MUV2.DE,Munchener Ruckversicherungs-Gesellschaft Aktiengesellschaft in Munchen,euro-stoxx-50
+NDA-FI.HE,Nordea Bank Abp,euro-stoxx-50
+PRX.AS,Prosus N.V.,euro-stoxx-50
+RHM.DE,Rheinmetall AG,euro-stoxx-50
+SAF.PA,Safran SA,euro-stoxx-50
+SGO.PA,Compagnie de Saint-Gobain S.A.,euro-stoxx-50
+SAN.PA,Sanofi,euro-stoxx-50
+SAP.DE,SAP SE,euro-stoxx-50
+SU.PA,Schneider Electric S.E.,euro-stoxx-50
+SIE.DE,Siemens Aktiengesellschaft,euro-stoxx-50
+ENR.DE,Siemens Energy AG,euro-stoxx-50
+TTE.PA,TotalEnergies SE,euro-stoxx-50
+DG.PA,Vinci S.A.,euro-stoxx-50
+UCG.MI,UniCredit S.p.A.,euro-stoxx-50
+VOW.DE,Volkswagen AG,euro-stoxx-50
+WKL.AS,Wolters Kluwer N.V.,euro-stoxx-50
+ADBE,Adobe Inc.,nasdaq-100
+AMD,"Advanced Micro Devices, Inc.",nasdaq-100
+ABNB,"Airbnb, Inc. Class A",nasdaq-100
+ALNY,"Alnylam Pharmaceuticals, Inc.",nasdaq-100
+GOOGL,Alphabet Inc.,nasdaq-100
+GOOG,Alphabet Inc.,nasdaq-100
+AEP,"American Electric Power Company, Inc.",nasdaq-100
+ADI,"Analog Devices, Inc.",nasdaq-100
+AMAT,"Applied Materials, Inc.",nasdaq-100
+APP,AppLovin Corp. Class A,nasdaq-100
+ARM,Arm Holdings plc,nasdaq-100
+ASML,ASML Holding N.V.,nasdaq-100
+TEAM,Atlassian Corporation Plc,nasdaq-100
+ADSK,"Autodesk, Inc.",nasdaq-100
+ADP,"Automatic Data Processing, Inc.",nasdaq-100
+AXON,Axon Enterprise Inc,nasdaq-100
+BKR,Baker Hughes Company Class A,nasdaq-100
+BKNG,Booking Holdings Inc.,nasdaq-100
+AVGO,Broadcom Inc.,nasdaq-100
+CDNS,"Cadence Design Systems, Inc.",nasdaq-100
+CHTR,"Charter Communications, Inc. Class A",nasdaq-100
+CTAS,Cintas Corporation,nasdaq-100
+CCEP,Coca-Cola Europacific Partners PLC,nasdaq-100
+CTSH,Cognizant Technology Solutions Corporation Class A,nasdaq-100
+CMCSA,Comcast Corporation,nasdaq-100
+CEG,Constellation Energy Corporation,nasdaq-100
+CPRT,"Copart, Inc.",nasdaq-100
+CSGP,"CoStar Group, Inc.",nasdaq-100
+COST,Costco Wholesale Corporation,nasdaq-100
+CRWD,"CrowdStrike Holdings, Inc. Class A",nasdaq-100
+CSX,CSX Corporation,nasdaq-100
+DDOG,"Datadog, Inc. Class A",nasdaq-100
+DXCM,"DexCom, Inc.",nasdaq-100
+FANG,"Diamondback Energy, Inc.",nasdaq-100
+DASH,"DoorDash, Inc.",nasdaq-100
+EXC,Exelon Corporation,nasdaq-100
+FAST,Fastenal Company,nasdaq-100
+FER,Ferrovial SE,nasdaq-100
+FTNT,"Fortinet, Inc.",nasdaq-100
+GEHC,GE HealthCare Technologies Inc.,nasdaq-100
+GILD,"Gilead Sciences, Inc.",nasdaq-100
+IDXX,"IDEXX Laboratories, Inc.",nasdaq-100
+INSM,Insmed Incorporated,nasdaq-100
+INTC,Intel Corporation,nasdaq-100
+INTU,Intuit Inc.,nasdaq-100
+ISRG,"Intuitive Surgical, Inc.",nasdaq-100
+KDP,Keurig Dr Pepper Inc.,nasdaq-100
+KLAC,KLA Corporation,nasdaq-100
+KHC,Kraft Heinz Company,nasdaq-100
+LRCX,Lam Research Corporation,nasdaq-100
+LIN,Linde plc,nasdaq-100
+MAR,"Marriott International, Inc. Class A",nasdaq-100
+MRVL,"Marvell Technology, Inc.",nasdaq-100
+MELI,"MercadoLibre, Inc.",nasdaq-100
+META,"Meta Platforms, Inc.",nasdaq-100
+MCHP,Microchip Technology Incorporated,nasdaq-100
+MU,"Micron Technology, Inc.",nasdaq-100
+MSTR,Strategy Inc,nasdaq-100
+MDLZ,"Mondelez International, Inc. Class A",nasdaq-100
+MPWR,"Monolithic Power Systems, Inc.",nasdaq-100
+MNST,Monster Beverage Corporation,nasdaq-100
+NFLX,"Netflix, Inc.",nasdaq-100
+NXPI,NXP Semiconductors NV,nasdaq-100
+ORLY,"O'Reilly Automotive, Inc.",nasdaq-100
+ODFL,"Old Dominion Freight Line, Inc.",nasdaq-100
+PCAR,PACCAR Inc,nasdaq-100
+PLTR,Palantir Technologies Inc. Class A,nasdaq-100
+PANW,"Palo Alto Networks, Inc.",nasdaq-100
+PAYX,"Paychex, Inc.",nasdaq-100
+PYPL,"PayPal Holdings, Inc.",nasdaq-100
+PDD,PDD Holdings Inc.,nasdaq-100
+PEP,"PepsiCo, Inc.",nasdaq-100
+QCOM,QUALCOMM Incorporated,nasdaq-100
+REGN,"Regeneron Pharmaceuticals, Inc.",nasdaq-100
+ROP,"Roper Technologies, Inc.",nasdaq-100
+ROST,"Ross Stores, Inc.",nasdaq-100
+STX,Seagate Technology Holdings PLC,nasdaq-100
+SHOP,Shopify Inc.,nasdaq-100
+SBUX,Starbucks Corporation,nasdaq-100
+SNPS,"Synopsys, Inc.",nasdaq-100
+TMUS,"T-Mobile US, Inc.",nasdaq-100
+TTWO,"Take-Two Interactive Software, Inc.",nasdaq-100
+TSLA,"Tesla, Inc.",nasdaq-100
+TXN,Texas Instruments Incorporated,nasdaq-100
+TRI,Thomson Reuters Corporation,nasdaq-100
+VRSK,"Verisk Analytics, Inc.",nasdaq-100
+VRTX,Vertex Pharmaceuticals Incorporated,nasdaq-100
+WDC,Western Digital Corporation,nasdaq-100
+WDAY,"Workday, Inc. Class A",nasdaq-100
+XEL,Xcel Energy Inc.,nasdaq-100
+ZS,"Zscaler, Inc.",nasdaq-100
+BEI.DE,,dax-40
+BNR.DE,,dax-40
+CBK.DE,,dax-40
+CON.DE,,dax-40
+DTG.DE,,dax-40
+EOAN.DE,,dax-40
+FRE.DE,,dax-40
+FME.DE,,dax-40
+G1A.DE,,dax-40
+HNR1.DE,,dax-40
+HEI.DE,,dax-40
+HEN3.DE,,dax-40
+MRK.DE,,dax-40
+MTX.DE,,dax-40
+PAH3.DE,,dax-40
+QIA.DE,,dax-40
+RWE.DE,,dax-40
+G24.DE,,dax-40
+SHL.DE,,dax-40
+SY1.DE,,dax-40
+VOW3.DE,,dax-40
+VNA.DE,,dax-40
+ZAL.DE,,dax-40
+AC.PA,,cac-40
+MT.AS,,cac-40
+EN.PA,,cac-40
+BVI.PA,,cac-40
+CAP.PA,,cac-40
+CA.PA,,cac-40
+ACA.PA,,cac-40
+DSY.PA,,cac-40
+EDEN.PA,,cac-40
+ENGI.PA,,cac-40
+ERF.PA,,cac-40
+KER.PA,,cac-40
+LR.PA,,cac-40
+ML.PA,,cac-40
+ORA.PA,,cac-40
+RI.PA,,cac-40
+PUB.PA,,cac-40
+RNO.PA,,cac-40
+GLE.PA,,cac-40
+STLAP.PA,,cac-40
+STMPA.PA,,cac-40
+TEP.PA,,cac-40
+HO.PA,,cac-40
+URW.PA,,cac-40
+VIE.PA,,cac-40
+III.L,,ftse-100
+ADM.L,,ftse-100
+AAF.L,,ftse-100
+ALW.L,,ftse-100
+AAL.L,,ftse-100
+ANTO.L,,ftse-100
+ABF.L,,ftse-100
+AZN.L,,ftse-100
+AUTO.L,,ftse-100
+AV.L,,ftse-100
+BAB.L,,ftse-100
+BA.L,,ftse-100
+BARC.L,,ftse-100
+BTRW.L,,ftse-100
+BEZ.L,,ftse-100
+BKG.L,,ftse-100
+BP.L,,ftse-100
+BATS.L,,ftse-100
+BLND.L,,ftse-100
+BT-A.L,,ftse-100
+BNZL.L,,ftse-100
+BRBY.L,,ftse-100
+CNA.L,,ftse-100
+CCEP.L,,ftse-100
+CCH.L,,ftse-100
+CPG.L,,ftse-100
+CTEC.L,,ftse-100
+CRDA.L,,ftse-100
+DCC.L,,ftse-100
+DGE.L,,ftse-100
+DPLM.L,,ftse-100
+EDV.L,,ftse-100
+ENT.L,,ftse-100
+EZJ.L,,ftse-100
+EXPN.L,,ftse-100
+FCIT.L,,ftse-100
+FRES.L,,ftse-100
+GAW.L,,ftse-100
+GLEN.L,,ftse-100
+GSK.L,,ftse-100
+HLN.L,,ftse-100
+HLMA.L,,ftse-100
+HIK.L,,ftse-100
+HSX.L,,ftse-100
+HWDN.L,,ftse-100
+HSBA.L,,ftse-100
+ICG.L,,ftse-100
+IHG.L,,ftse-100
+IMI.L,,ftse-100
+IMB.L,,ftse-100
+INF.L,,ftse-100
+IAG.L,,ftse-100
+ITRK.L,,ftse-100
+JD.L,,ftse-100
+KGF.L,,ftse-100
+LAND.L,,ftse-100
+LGEN.L,,ftse-100
+LLOY.L,,ftse-100
+LMP.L,,ftse-100
+LSEG.L,,ftse-100
+MNG.L,,ftse-100
+MKS.L,,ftse-100
+MRO.L,,ftse-100
+MTLN.L,,ftse-100
+MNDI.L,,ftse-100
+NG.L,,ftse-100
+NWG.L,,ftse-100
+NXT.L,,ftse-100
+PSON.L,,ftse-100
+PSH.L,,ftse-100
+PSN.L,,ftse-100
+PCT.L,,ftse-100
+PRU.L,,ftse-100
+RKT.L,,ftse-100
+REL.L,,ftse-100
+RTO.L,,ftse-100
+RMV.L,,ftse-100
+RIO.L,,ftse-100
+RR.L,,ftse-100
+SGE.L,,ftse-100
+SBRY.L,,ftse-100
+SDR.L,,ftse-100
+SMT.L,,ftse-100
+SGRO.L,,ftse-100
+SVT.L,,ftse-100
+SHEL.L,,ftse-100
+SMIN.L,,ftse-100
+SN.L,,ftse-100
+SPX.L,,ftse-100
+SSE.L,,ftse-100
+STAN.L,,ftse-100
+STJ.L,,ftse-100
+TSCO.L,,ftse-100
+BBOX.L,,ftse-100
+ULVR.L,,ftse-100
+UU.L,,ftse-100
+VOD.L,,ftse-100
+WEIR.L,,ftse-100
+WTB.L,,ftse-100
+AOS,A.O. Smith Corporation,sp-500
+ABT,Abbott Laboratories,sp-500
+ABBV,AbbVie Inc.,sp-500
+ACN,Accenture Plc Class A,sp-500
+AES,The AES Corporation,sp-500
+AFL,Aflac Incorporated,sp-500
+A,"Agilent Technologies, Inc.",sp-500
+APD,"Air Products and Chemicals, Inc.",sp-500
+AKAM,"Akamai Technologies, Inc.",sp-500
+ALB,Albemarle Corporation,sp-500
+ARE,"Alexandria Real Estate Equities, Inc.",sp-500
+ALGN,"Align Technology, Inc.",sp-500
+ALLE,Allegion plc,sp-500
+LNT,Alliant Energy Corporation,sp-500
+ALL,The Allstate Corporation,sp-500
+MO,"Altria Group, Inc.",sp-500
+AMCR,Amcor plc,sp-500
+AEE,Ameren Corporation,sp-500
+AIG,"American International Group, Inc.",sp-500
+AMT,American Tower Corporation,sp-500
+AWK,"American Water Works Company, Inc.",sp-500
+AMP,"Ameriprise Financial, Inc.",sp-500
+AME,"AMETEK, Inc.",sp-500
+APH,Amphenol Corporation Class A,sp-500
+AON,Aon Plc Class A,sp-500
+APA,APA Corporation,sp-500
+APO,"Apollo Global Management, Inc.",sp-500
+APTV,Aptiv PLC,sp-500
+ACGL,Arch Capital Group Ltd.,sp-500
+ADM,Archer-Daniels-Midland Company,sp-500
+ARES,Ares Management Corporation,sp-500
+ANET,"Arista Networks, Inc.",sp-500
+AJG,Arthur J. Gallagher & Co.,sp-500
+AIZ,"Assurant, Inc.",sp-500
+T,AT&T Inc.,sp-500
+ATO,Atmos Energy Corporation,sp-500
+AZO,"AutoZone, Inc.",sp-500
+AVY,Avery Dennison Corporation,sp-500
+BALL,Ball Corporation,sp-500
+BAC,Bank of America Corporation,sp-500
+BAX,Baxter International Inc.,sp-500
+BDX,"Becton, Dickinson and Company",sp-500
+BRK-B,Berkshire Hathaway Inc.,sp-500
+BBY,"Best Buy Co., Inc.",sp-500
+TECH,Bio-Techne Corporation,sp-500
+BIIB,Biogen Inc.,sp-500
+BLK,"BlackRock, Inc.",sp-500
+BX,Blackstone Inc.,sp-500
+XYZ,Block Inc.,sp-500
+BSX,Boston Scientific Corporation,sp-500
+BMY,Bristol-Myers Squibb Company,sp-500
+BR,"Broadridge Financial Solutions, Inc.",sp-500
+BRO,"Brown & Brown, Inc.",sp-500
+BF-B,Brown-Forman Corporation,sp-500
+BLDR,"Builders FirstSource, Inc.",sp-500
+BG,Bunge Limited,sp-500
+BXP,"BXP, Inc.",sp-500
+CHRW,"C.H. Robinson Worldwide, Inc.",sp-500
+CPT,Camden Property Trust,sp-500
+CPB,Campbell Soup Company,sp-500
+COF,Capital One Financial Corporation,sp-500
+CAH,"Cardinal Health, Inc.",sp-500
+CCL,Carnival Corporation & plc,sp-500
+CARR,Carrier Global Corp.,sp-500
+CVNA,Carvana Co.,sp-500
+CBOE,Cboe Global Markets Inc,sp-500
+CBRE,"CBRE Group, Inc. Class A",sp-500
+CDW,CDW Corporation,sp-500
+COR,"Cencora, Inc.",sp-500
+CNC,Centene Corporation,sp-500
+CNP,"CenterPoint Energy, Inc.",sp-500
+CF,"CF Industries Holdings, Inc.",sp-500
+CRL,"Charles River Laboratories International, Inc.",sp-500
+SCHW,The Charles Schwab Corporation,sp-500
+CMG,"Chipotle Mexican Grill, Inc.",sp-500
+CB,Chubb Limited,sp-500
+CHD,"Church & Dwight Co., Inc.",sp-500
+CIEN,Ciena Corporation,sp-500
+CI,Cigna Corporation,sp-500
+CINF,Cincinnati Financial Corporation,sp-500
+C,Citigroup Inc.,sp-500
+CFG,"Citizens Financial Group, Inc.",sp-500
+CLX,The Clorox Company,sp-500
+CME,CME Group Inc.,sp-500
+CMS,CMS Energy Corporation,sp-500
+COIN,"Coinbase Global, Inc. Class A",sp-500
+CL,Colgate-Palmolive Company,sp-500
+FIX,"Comfort Systems USA, Inc.",sp-500
+CAG,"Conagra Brands, Inc.",sp-500
+COP,ConocoPhillips,sp-500
+ED,"Consolidated Edison, Inc.",sp-500
+STZ,"Constellation Brands, Inc.",sp-500
+COO,"The Cooper Companies, Inc.",sp-500
+GLW,Corning Inc,sp-500
+CPAY,Corpay Inc.,sp-500
+CTVA,Corteva Inc,sp-500
+CRH,CRH plc,sp-500
+CCI,Crown Castle Inc.,sp-500
+CMI,Cummins Inc.,sp-500
+CVS,CVS Health Corporation,sp-500
+DHR,Danaher Corporation,sp-500
+DRI,"Darden Restaurants, Inc.",sp-500
+DVA,DaVita Inc.,sp-500
+DECK,Deckers Outdoor Corporation,sp-500
+DE,Deere & Company,sp-500
+DELL,Dell Technologies Inc.,sp-500
+DAL,"Delta Air Lines, Inc.",sp-500
+DVN,Devon Energy Corporation,sp-500
+DLR,"Digital Realty Trust, Inc.",sp-500
+DG,Dollar General Corporation,sp-500
+DLTR,"Dollar Tree, Inc.",sp-500
+D,"Dominion Energy, Inc.",sp-500
+DPZ,"Domino's Pizza, Inc.",sp-500
+DOV,Dover Corporation,sp-500
+DOW,Dow Inc.,sp-500
+DHI,"D.R. Horton, Inc.",sp-500
+DTE,DTE Energy Company,sp-500
+DUK,Duke Energy Corporation,sp-500
+DD,"DuPont de Nemours, Inc.",sp-500
+ETN,Eaton Corp. Plc,sp-500
+EBAY,eBay Inc.,sp-500
+ECL,Ecolab Inc.,sp-500
+EIX,Edison International,sp-500
+EW,Edwards Lifesciences Corporation,sp-500
+ELV,Elevance Health Inc.,sp-500
+EME,"EMCOR Group, Inc.",sp-500
+EMR,Emerson Electric Co.,sp-500
+ETR,Entergy Corporation,sp-500
+EOG,"EOG Resources, Inc.",sp-500
+EPAM,"EPAM Systems, Inc.",sp-500
+EQT,EQT Corporation,sp-500
+EFX,Equifax Inc.,sp-500
+EQIX,"Equinix, Inc.",sp-500
+ERIE,Erie Indemnity Company,sp-500
+ESS,"Essex Property Trust, Inc.",sp-500
+EL,The Estee Lauder Companies Inc.,sp-500
+EG,Everest Group Ltd.,sp-500
+EVRG,"Evergy, Inc.",sp-500
+ES,Eversource Energy,sp-500
+EXE,Expand Energy Corporation,sp-500
+EXPE,"Expedia Group, Inc.",sp-500
+EXPD,"Expeditors International of Washington, Inc.",sp-500
+EXR,Extra Space Storage Inc.,sp-500
+XOM,Exxon Mobil Corporation,sp-500
+FFIV,"F5, Inc.",sp-500
+FDS,FactSet Research Systems Inc.,sp-500
+FICO,Fair Isaac Corporation,sp-500
+FRT,Federal Realty Investment Trust,sp-500
+FDX,FedEx Corporation,sp-500
+FIS,"Fidelity National Information Services, Inc.",sp-500
+FITB,Fifth Third Bancorp,sp-500
+FSLR,"First Solar, Inc.",sp-500
+FE,FirstEnergy Corp.,sp-500
+FISV,Fiserv Inc.,sp-500
+F,Ford Motor Company,sp-500
+FTV,Fortive Corporation,sp-500
+FOXA,Fox Corporation Class A,sp-500
+FOX,Fox Corporation,sp-500
+BEN,"Franklin Resources, Inc.",sp-500
+FCX,"Freeport-McMoRan, Inc.",sp-500
+GRMN,Garmin Ltd.,sp-500
+IT,"Gartner, Inc.",sp-500
+GE,GE Aerospace,sp-500
+GEV,GE Vernova Inc.,sp-500
+GEN,Gen Digital Inc.,sp-500
+GNRC,Generac Holdings Inc.,sp-500
+GD,General Dynamics Corporation,sp-500
+GIS,"General Mills, Inc.",sp-500
+GM,General Motors Company,sp-500
+GPC,Genuine Parts Company,sp-500
+GPN,Global Payments Inc.,sp-500
+GL,Globe Life Inc.,sp-500
+GDDY,GoDaddy Inc.,sp-500
+HAL,Halliburton Company,sp-500
+HIG,"The Hartford Financial Services Group, Inc.",sp-500
+HAS,"Hasbro, Inc.",sp-500
+HCA,"HCA Healthcare, Inc.",sp-500
+DOC,"Healthpeak Properties, Inc.",sp-500
+HSIC,"Henry Schein, Inc.",sp-500
+HSY,The Hershey Company,sp-500
+HPE,Hewlett Packard Enterprise Co.,sp-500
+HLT,Hilton Worldwide Holdings Inc.,sp-500
+HRL,Hormel Foods Corporation,sp-500
+HST,"Host Hotels & Resorts, Inc.",sp-500
+HWM,Howmet Aerospace Inc.,sp-500
+HPQ,HP Inc.,sp-500
+HUBB,Hubbell Incorporated,sp-500
+HUM,Humana Inc.,sp-500
+HBAN,Huntington Bancshares Incorporated,sp-500
+HII,"Huntington Ingalls Industries, Inc.",sp-500
+IEX,IDEX Corporation,sp-500
+ITW,Illinois Tool Works Inc.,sp-500
+INCY,Incyte Corporation,sp-500
+IR,Ingersoll Rand Inc.,sp-500
+PODD,Insulet Corporation,sp-500
+IBKR,"Interactive Brokers Group, Inc. Class A",sp-500
+ICE,"Intercontinental Exchange, Inc.",sp-500
+IFF,International Flavors & Fragrances Inc.,sp-500
+IP,International Paper Company,sp-500
+IVZ,Invesco Ltd.,sp-500
+INVH,Invitation Homes Inc.,sp-500
+IQV,IQVIA Holdings Inc,sp-500
+IRM,Iron Mountain Incorporated,sp-500
+JBHT,"J.B. Hunt Transport Services, Inc.",sp-500
+JBL,Jabil Inc.,sp-500
+JKHY,"Jack Henry & Associates, Inc.",sp-500
+J,Jacobs Solutions Inc.,sp-500
+JCI,Johnson Controls International plc,sp-500
+KEY,KeyCorp,sp-500
+KEYS,Keysight Technologies Inc,sp-500
+KMB,Kimberly-Clark Corporation,sp-500
+KIM,Kimco Realty Corporation,sp-500
+KMI,Kinder Morgan Inc Class P,sp-500
+KKR,KKR & Co. Inc.,sp-500
+KR,The Kroger Co.,sp-500
+LHX,L3Harris Technologies Inc,sp-500
+LH,Labcorp Holdings Inc.,sp-500
+LW,"Lamb Weston Holdings, Inc.",sp-500
+LVS,Las Vegas Sands Corp.,sp-500
+LDOS,"Leidos Holdings, Inc.",sp-500
+LEN,Lennar Corporation,sp-500
+LII,Lennox International Inc.,sp-500
+LLY,Eli Lilly and Company,sp-500
+LYV,"Live Nation Entertainment, Inc.",sp-500
+LMT,Lockheed Martin Corporation,sp-500
+L,Loews Corporation,sp-500
+LOW,"Lowe's Companies, Inc.",sp-500
+LULU,Lululemon Athletica Inc.,sp-500
+LYB,LyondellBasell Industries NV,sp-500
+MTB,M&T Bank Corporation,sp-500
+MPC,Marathon Petroleum Corporation,sp-500
+MRSH,Marsh,sp-500
+MLM,"Martin Marietta Materials, Inc.",sp-500
+MAS,Masco Corporation,sp-500
+MA,Mastercard Incorporated Class A,sp-500
+MTCH,"Match Group, Inc.",sp-500
+MKC,"McCormick & Company, Incorporated",sp-500
+MCK,McKesson Corporation,sp-500
+MDT,Medtronic plc,sp-500
+MET,"MetLife, Inc.",sp-500
+MTD,"Mettler-Toledo International, Inc.",sp-500
+MGM,MGM Resorts International,sp-500
+MAA,"Mid-America Apartment Communities, Inc.",sp-500
+MRNA,"Moderna, Inc.",sp-500
+MOH,"Molina Healthcare, Inc.",sp-500
+TAP,Molson Coors Beverage Company,sp-500
+MCO,Moody's Corporation,sp-500
+MS,Morgan Stanley,sp-500
+MOS,The Mosaic Company,sp-500
+MSI,"Motorola Solutions, Inc.",sp-500
+MSCI,MSCI Inc.,sp-500
+NDAQ,"Nasdaq, Inc.",sp-500
+NTAP,"NetApp, Inc.",sp-500
+NEM,Newmont Corporation,sp-500
+NWSA,News Corporation,sp-500
+NWS,News Corporation,sp-500
+NEE,"NextEra Energy, Inc.",sp-500
+NI,NiSource Inc,sp-500
+NDSN,Nordson Corporation,sp-500
+NSC,Norfolk Southern Corporation,sp-500
+NTRS,Northern Trust Corporation,sp-500
+NOC,Northrop Grumman Corp.,sp-500
+NCLH,Norwegian Cruise Line Holdings Ltd.,sp-500
+NRG,"NRG Energy, Inc.",sp-500
+NUE,Nucor Corporation,sp-500
+NVR,"NVR, Inc.",sp-500
+OXY,Occidental Petroleum Corporatio,sp-500
+OMC,Omnicom Group Inc.,sp-500
+ON,ON Semiconductor Corporation,sp-500
+OKE,"ONEOK, Inc.",sp-500
+ORCL,Oracle Corporation,sp-500
+OTIS,Otis Worldwide Corporation,sp-500
+PKG,Packaging Corporation of America,sp-500
+PH,Parker-Hannifin Corporation,sp-500
+PAYC,"Paycom Software, Inc.",sp-500
+PNR,Pentair plc,sp-500
+PFE,"Pfizer, Inc.",sp-500
+PCG,PG&E Corporation,sp-500
+PM,Philip Morris International Inc.,sp-500
+PSX,Phillips 66,sp-500
+PNW,Pinnacle West Capital Corp,sp-500
+PNC,"The PNC Financial Services Group, Inc.",sp-500
+POOL,Pool Corporation,sp-500
+PPG,"PPG Industries, Inc.",sp-500
+PPL,PPL Corporation,sp-500
+PFG,"Principal Financial Group, Inc.",sp-500
+PGR,Progressive Corporation,sp-500
+PLD,"Prologis, Inc.",sp-500
+PRU,"Prudential Financial, Inc.",sp-500
+PEG,Public Service Enterprise Group Inc,sp-500
+PTC,PTC Inc.,sp-500
+PSA,Public Storage,sp-500
+PHM,"PulteGroup, Inc.",sp-500
+PWR,"Quanta Services, Inc.",sp-500
+DGX,Quest Diagnostics Incorporated,sp-500
+Q,Qnity Electronics Inc.,sp-500
+RL,Ralph Lauren Corporation Class A,sp-500
+RJF,"Raymond James Financial, Inc.",sp-500
+RTX,RTX Corporation,sp-500
+O,Realty Income Corporation,sp-500
+REG,Regency Centers Corporation,sp-500
+RF,Regions Financial Corporation,sp-500
+RSG,"Republic Services, Inc.",sp-500
+RMD,ResMed Inc.,sp-500
+RVTY,Revvity Inc.,sp-500
+HOOD,Robinhood Markets Inc.,sp-500
+ROK,"Rockwell Automation, Inc.",sp-500
+ROL,"Rollins, Inc.",sp-500
+RCL,Royal Caribbean Group,sp-500
+SPGI,S&P Global Inc.,sp-500
+SNDK,Sandisk Corporation,sp-500
+SBAC,SBA Communications Corporation,sp-500
+SLB,Slb N.V.,sp-500
+SRE,Sempra Energy,sp-500
+NOW,"ServiceNow, Inc.",sp-500
+SPG,"Simon Property Group, Inc.",sp-500
+SWKS,"Skyworks Solutions, Inc.",sp-500
+SJM,J.M. Smucker Company,sp-500
+SW,Smurfit WestRock plc,sp-500
+SNA,Snap-on Incorporated,sp-500
+SOLV,Solventum Corporation,sp-500
+SO,The Southern Company,sp-500
+LUV,Southwest Airlines Co.,sp-500
+SWK,"Stanley Black & Decker, Inc.",sp-500
+STT,State Street Corporation,sp-500
+STLD,"Steel Dynamics, Inc.",sp-500
+STE,STERIS plc,sp-500
+SYK,Stryker Corporation,sp-500
+SMCI,"Super Micro Computer, Inc.",sp-500
+SYF,Synchrony Financial,sp-500
+SYY,Sysco Corporation,sp-500
+TROW,"T. Rowe Price Group, Inc.",sp-500
+TPR,"Tapestry, Inc.",sp-500
+TRGP,Targa Resources Corp.,sp-500
+TGT,Target Corporation,sp-500
+TEL,TE Connectivity Ltd.,sp-500
+TDY,Teledyne Technologies Incorporated,sp-500
+TER,"Teradyne, Inc.",sp-500
+TPL,Texas Pacific Land Corporation,sp-500
+TXT,Textron Inc.,sp-500
+TMO,Thermo Fisher Scientific Inc.,sp-500
+TJX,TJX Companies Inc,sp-500
+TKO,TKO Group Holdings Inc.,sp-500
+TTD,"The Trade Desk, Inc.",sp-500
+TSCO,Tractor Supply Company,sp-500
+TT,Trane Technologies plc,sp-500
+TDG,TransDigm Group Incorporated,sp-500
+TRMB,Trimble Inc.,sp-500
+TFC,Truist Financial Corporation,sp-500
+TYL,"Tyler Technologies, Inc.",sp-500
+TSN,"Tyson Foods, Inc. Class A",sp-500
+USB,U.S. Bancorp,sp-500
+UBER,"Uber Technologies, Inc.",sp-500
+UDR,"UDR, Inc.",sp-500
+ULTA,Ulta Beauty Inc.,sp-500
+UNP,Union Pacific Corporation,sp-500
+UAL,"United Airlines Holdings, Inc.",sp-500
+UPS,"United Parcel Service, Inc.",sp-500
+URI,"United Rentals, Inc.",sp-500
+UHS,"Universal Health Services, Inc. Class B",sp-500
+VLO,Valero Energy Corporation,sp-500
+VTR,"Ventas, Inc.",sp-500
+VLTO,Veralto Corp,sp-500
+VRSN,"VeriSign, Inc.",sp-500
+VTRS,"Viatris, Inc.",sp-500
+VICI,VICI Properties Inc.,sp-500
+VST,Vistra Corp.,sp-500
+VMC,Vulcan Materials Company,sp-500
+WRB,W. R. Berkley Corporation,sp-500
+GWW,"W.W. Grainger, Inc.",sp-500
+WAB,Westinghouse Air Brake Technologies Corporation,sp-500
+WM,"Waste Management, Inc.",sp-500
+WAT,Waters Corporation,sp-500
+WEC,WEC Energy Group Inc,sp-500
+WFC,Wells Fargo & Company,sp-500
+WELL,Welltower Inc.,sp-500
+WST,"West Pharmaceutical Services, Inc.",sp-500
+WY,Weyerhaeuser Company,sp-500
+WSM,"Williams-Sonoma, Inc.",sp-500
+WMB,"The Williams Companies, Inc.",sp-500
+WTW,Willis Towers Watson Public Limited Company,sp-500
+WYNN,"Wynn Resorts, Limited",sp-500
+XYL,Xylem Inc.,sp-500
+YUM,"Yum! Brands, Inc.",sp-500
+ZBRA,Zebra Technologies Corporation Class A,sp-500
+ZBH,"Zimmer Biomet Holdings, Inc.",sp-500
+ZTS,Zoetis Inc.,sp-500
+9202.T,,nikkei-225
+9201.T,,nikkei-225
+7267.T,,nikkei-225
+7202.T,,nikkei-225
+7261.T,,nikkei-225
+7211.T,,nikkei-225
+7201.T,,nikkei-225
+7270.T,,nikkei-225
+7269.T,,nikkei-225
+7203.T,,nikkei-225
+7272.T,,nikkei-225
+8304.T,,nikkei-225
+8331.T,,nikkei-225
+7186.T,,nikkei-225
+8354.T,,nikkei-225
+8306.T,,nikkei-225
+8411.T,,nikkei-225
+8308.T,,nikkei-225
+5831.T,,nikkei-225
+8316.T,,nikkei-225
+8309.T,,nikkei-225
+3407.T,,nikkei-225
+4061.T,,nikkei-225
+4901.T,,nikkei-225
+4452.T,,nikkei-225
+3405.T,,nikkei-225
+4188.T,,nikkei-225
+4183.T,,nikkei-225
+4021.T,,nikkei-225
+6988.T,,nikkei-225
+4004.T,,nikkei-225
+4063.T,,nikkei-225
+4911.T,,nikkei-225
+4005.T,,nikkei-225
+4043.T,,nikkei-225
+4042.T,,nikkei-225
+4208.T,,nikkei-225
+9433.T,,nikkei-225
+9432.T,,nikkei-225
+9434.T,,nikkei-225
+9984.T,,nikkei-225
+1721.T,,nikkei-225
+1925.T,,nikkei-225
+1808.T,,nikkei-225
+1963.T,,nikkei-225
+1812.T,,nikkei-225
+1802.T,,nikkei-225
+1928.T,,nikkei-225
+1803.T,,nikkei-225
+1801.T,,nikkei-225
+6857.T,,nikkei-225
+6770.T,,nikkei-225
+7751.T,,nikkei-225
+6952.T,,nikkei-225
+6902.T,,nikkei-225
+6954.T,,nikkei-225
+6504.T,,nikkei-225
+6702.T,,nikkei-225
+6674.T,,nikkei-225
+6501.T,,nikkei-225
+6861.T,,nikkei-225
+6971.T,,nikkei-225
+6920.T,,nikkei-225
+6479.T,,nikkei-225
+6503.T,,nikkei-225
+6981.T,,nikkei-225
+6701.T,,nikkei-225
+6594.T,,nikkei-225
+6645.T,,nikkei-225
+6752.T,,nikkei-225
+6723.T,,nikkei-225
+7752.T,,nikkei-225
+6963.T,,nikkei-225
+7735.T,,nikkei-225
+6724.T,,nikkei-225
+6753.T,,nikkei-225
+6758.T,,nikkei-225
+6526.T,,nikkei-225
+6976.T,,nikkei-225
+6762.T,,nikkei-225
+8035.T,,nikkei-225
+6506.T,,nikkei-225
+6841.T,,nikkei-225
+9502.T,,nikkei-225
+9503.T,,nikkei-225
+9501.T,,nikkei-225
+1332.T,,nikkei-225
+2802.T,,nikkei-225
+2502.T,,nikkei-225
+2914.T,,nikkei-225
+2801.T,,nikkei-225
+2503.T,,nikkei-225
+2269.T,,nikkei-225
+2282.T,,nikkei-225
+2871.T,,nikkei-225
+2002.T,,nikkei-225
+2501.T,,nikkei-225
+9532.T,,nikkei-225
+9531.T,,nikkei-225
+5201.T,,nikkei-225
+5333.T,,nikkei-225
+5214.T,,nikkei-225
+5233.T,,nikkei-225
+5301.T,,nikkei-225
+5332.T,,nikkei-225
+8750.T,,nikkei-225
+8725.T,,nikkei-225
+8630.T,,nikkei-225
+8795.T,,nikkei-225
+8766.T,,nikkei-225
+9147.T,,nikkei-225
+9064.T,,nikkei-225
+6113.T,,nikkei-225
+6367.T,,nikkei-225
+6361.T,,nikkei-225
+6305.T,,nikkei-225
+7004.T,,nikkei-225
+7013.T,,nikkei-225
+5631.T,,nikkei-225
+6473.T,,nikkei-225
+6301.T,,nikkei-225
+6326.T,,nikkei-225
+7011.T,,nikkei-225
+6471.T,,nikkei-225
+6472.T,,nikkei-225
+6103.T,,nikkei-225
+6302.T,,nikkei-225
+6273.T,,nikkei-225
+9107.T,,nikkei-225
+9104.T,,nikkei-225
+9101.T,,nikkei-225
+1605.T,,nikkei-225
+5714.T,,nikkei-225
+5803.T,,nikkei-225
+5801.T,,nikkei-225
+5711.T,,nikkei-225
+5706.T,,nikkei-225
+3436.T,,nikkei-225
+5802.T,,nikkei-225
+5713.T,,nikkei-225
+8253.T,,nikkei-225
+8697.T,,nikkei-225
+8591.T,,nikkei-225
+7832.T,,nikkei-225
+7912.T,,nikkei-225
+7911.T,,nikkei-225
+7951.T,,nikkei-225
+5020.T,,nikkei-225
+5019.T,,nikkei-225
+4503.T,,nikkei-225
+4519.T,,nikkei-225
+4568.T,,nikkei-225
+4523.T,,nikkei-225
+4151.T,,nikkei-225
+4578.T,,nikkei-225
+4506.T,,nikkei-225
+4507.T,,nikkei-225
+4502.T,,nikkei-225
+6146.T,,nikkei-225
+7741.T,,nikkei-225
+4902.T,,nikkei-225
+7731.T,,nikkei-225
+7733.T,,nikkei-225
+4543.T,,nikkei-225
+3861.T,,nikkei-225
+9022.T,,nikkei-225
+9020.T,,nikkei-225
+9008.T,,nikkei-225
+9009.T,,nikkei-225
+9007.T,,nikkei-225
+9001.T,,nikkei-225
+9005.T,,nikkei-225
+9021.T,,nikkei-225
+8802.T,,nikkei-225
+8801.T,,nikkei-225
+8830.T,,nikkei-225
+8804.T,,nikkei-225
+3289.T,,nikkei-225
+8267.T,,nikkei-225
+9983.T,,nikkei-225
+3099.T,,nikkei-225
+3086.T,,nikkei-225
+8252.T,,nikkei-225
+7453.T,,nikkei-225
+9843.T,,nikkei-225
+3382.T,,nikkei-225
+8233.T,,nikkei-225
+3092.T,,nikkei-225
+5108.T,,nikkei-225
+5101.T,,nikkei-225
+8601.T,,nikkei-225
+8604.T,,nikkei-225
+6532.T,,nikkei-225
+4751.T,,nikkei-225
+2432.T,,nikkei-225
+4324.T,,nikkei-225
+6178.T,,nikkei-225
+9766.T,,nikkei-225
+4689.T,,nikkei-225
+4385.T,,nikkei-225
+2413.T,,nikkei-225
+3659.T,,nikkei-225
+7974.T,,nikkei-225
+4307.T,,nikkei-225
+4661.T,,nikkei-225
+4755.T,,nikkei-225
+6098.T,,nikkei-225
+9735.T,,nikkei-225
+3697.T,,nikkei-225
+9602.T,,nikkei-225
+4704.T,,nikkei-225
+7012.T,,nikkei-225
+5411.T,,nikkei-225
+5406.T,,nikkei-225
+5401.T,,nikkei-225
+3401.T,,nikkei-225
+3402.T,,nikkei-225
+8001.T,,nikkei-225
+8002.T,,nikkei-225
+8058.T,,nikkei-225
+8031.T,,nikkei-225
+2768.T,,nikkei-225
+8053.T,,nikkei-225
+8015.T,,nikkei-225
+AIXA.DE,,mdax
+AT1.DE,,mdax
+NDA.DE,,mdax
+BC8.DE,,mdax
+BFSA.DE,,mdax
+GBF.DE,,mdax
+AFX.DE,,mdax
+EVD.DE,,mdax
+DHER.DE,,mdax
+LHA.DE,,mdax
+EVK.DE,,mdax
+EVT.DE,,mdax
+FRA.DE,,mdax
+FNTN.DE,,mdax
+FPE3.DE,,mdax
+GXI.DE,,mdax
+HLE.DE,,mdax
+HFG.DE,,mdax
+HAG.DE,,mdax
+HOT.DE,,mdax
+BOSS.DE,,mdax
+JEN.DE,,mdax
+JUN3.DE,,mdax
+SDF.DE,,mdax
+KGX.DE,,mdax
+KBX.DE,,mdax
+KRN.DE,,mdax
+LXS.DE,,mdax
+LEG.DE,,mdax
+NEM.DE,,mdax
+NDX1.DE,,mdax
+PUM.DE,,mdax
+RAA.DE,,mdax
+RDC.DE,,mdax
+RRTL.DE,,mdax
+WAF.DE,,mdax
+STM.DE,,mdax
+SAX.DE,,mdax
+TEG.DE,,mdax
+TLX.DE,,mdax
+TMV.DE,,mdax
+TKA.DE,,mdax
+8TRA.DE,,mdax
+TUI1.DE,,mdax
+UTDI.DE,,mdax
+WCH.DE,,mdax
+1U1.DE,,sdax
+ADN1.DE,,sdax
+AAD.DE,,sdax
+AOF.DE,,sdax
+COK.DE,,sdax
+CWC.DE,,sdax
+DMP.DE,,sdax
+DEZ.DE,,sdax
+DRW3.DE,,sdax
+DUE.DE,,sdax
+EUZ.DE,,sdax
+EKT.DE,,sdax
+GFT.DE,,sdax
+GYC.DE,,sdax
+GLJ.DE,,sdax
+HDD.DE,,sdax
+INH.DE,,sdax
+JST.DE,,sdax
+KWS.DE,,sdax
+NA9.DE,,sdax
+NOEJ.DE,,sdax
+PAT.DE,,sdax
+PBB.DE,,sdax
+PNE3.DE,,sdax
+PSM.DE,,sdax
+TPE.DE,,sdax
+SFQ.DE,,sdax
+SZG.DE,,sdax
+SHA0.DE,,sdax
+YSN.DE,,sdax
+SIX2.DE,,sdax
+S92.DE,,sdax
+STO3.DE,,sdax
+SBS.DE,,sdax
+SZU.DE,,sdax
+WAC.DE,,sdax
+ELG.DE,,tecdax
+FYB.DE,,tecdax
+IOS.DE,,tecdax
+KTN.DE,,tecdax
+SRT3.DE,,tecdax
+SMHN.DE,,tecdax
+ATE.PA,,cac-mid-60
+APAM.AS,,cac-mid-60
+BOL.PA,,cac-mid-60
+CARM.PA,,cac-mid-60
+CLARI.PA,,cac-mid-60
+COV.PA,,cac-mid-60
+AM.PA,,cac-mid-60
+ELIOR.PA,,cac-mid-60
+ELIS.PA,,cac-mid-60
+ERA.PA,,cac-mid-60
+RF.PA,,cac-mid-60
+ICAD.PA,,cac-mid-60
+NK.PA,,cac-mid-60
+ITP.PA,,cac-mid-60
+IPN.PA,,cac-mid-60
+IPS.PA,,cac-mid-60
+DEC.PA,,cac-mid-60
+MERY.PA,,cac-mid-60
+NXI.PA,,cac-mid-60
+OPM.PA,,cac-mid-60
+RUI.PA,,cac-mid-60
+SOI.PA,,cac-mid-60
+SOP.PA,,cac-mid-60
+TE.PA,,cac-mid-60
+TFI.PA,,cac-mid-60
+TRI.PA,,cac-mid-60
+VK.PA,,cac-mid-60
+VLA.PA,,cac-mid-60
+VIRP.PA,,cac-mid-60
+VIRI.PA,,cac-mid-60
+VIV.PA,,cac-mid-60
+MF.PA,,cac-mid-60
+ABN.AS,,aex
+AGN.AS,,aex
+AKZA.AS,,aex
+ASM.AS,,aex
+ASRNL.AS,,aex
+BESI.AS,,aex
+DSFIR.AS,,aex
+EXO.AS,,aex
+HEIA.AS,,aex
+IMCD.AS,,aex
+KPN.AS,,aex
+NN.AS,,aex
+PHIA.AS,,aex
+RAND.AS,,aex
+REN.AS,,aex
+SHELL.AS,,aex
+UMG.AS,,aex
+UNA.AS,,aex
+ACKB.BR,,bel-20
+AED.BR,,bel-20
+AGS.BR,,bel-20
+AZE.BR,,bel-20
+DIE.BR,,bel-20
+ELI.BR,,bel-20
+GBLB.BR,,bel-20
+KBC.BR,,bel-20
+LOTB.BR,,bel-20
+MELE.BR,,bel-20
+MONT.BR,,bel-20
+SOF.BR,,bel-20
+SOLB.BR,,bel-20
+SYENS.BR,,bel-20
+UCB.BR,,bel-20
+UMI.BR,,bel-20
+WDP.BR,,bel-20
+ACS.MC,,ibex-35
+ACX.MC,,ibex-35
+AMS.MC,,ibex-35
+ANA.MC,,ibex-35
+ANE.MC,,ibex-35
+BKT.MC,,ibex-35
+CABK.MC,,ibex-35
+CLNX.MC,,ibex-35
+COL.MC,,ibex-35
+AENA.MC,,ibex-35
+ELE.MC,,ibex-35
+ENG.MC,,ibex-35
+FDR.MC,,ibex-35
+FER.MC,,ibex-35
+GRF.MC,,ibex-35
+IAG.MC,,ibex-35
+IDR.MC,,ibex-35
+LOG.MC,,ibex-35
+MAP.MC,,ibex-35
+MRL.MC,,ibex-35
+MTS.MC,,ibex-35
+NTGY.MC,,ibex-35
+PUIG.MC,,ibex-35
+RED.MC,,ibex-35
+REP.MC,,ibex-35
+ROVI.MC,,ibex-35
+SAB.MC,,ibex-35
+SCYR.MC,,ibex-35
+SLR.MC,,ibex-35
+TEF.MC,,ibex-35
+UNI.MC,,ibex-35
+ABB.ST,,omx-stockholm-30
+ADDT-B.ST,,omx-stockholm-30
+ALFA.ST,,omx-stockholm-30
+ASSA-B.ST,,omx-stockholm-30
+AZN.ST,,omx-stockholm-30
+ATCO-A.ST,,omx-stockholm-30
+BOL.ST,,omx-stockholm-30
+EPI-A.ST,,omx-stockholm-30
+EQT.ST,,omx-stockholm-30
+ERIC-B.ST,,omx-stockholm-30
+ESSITY-B.ST,,omx-stockholm-30
+EVO.ST,,omx-stockholm-30
+SHB-A.ST,,omx-stockholm-30
+HM-B.ST,,omx-stockholm-30
+HEXA-B.ST,,omx-stockholm-30
+INDU-C.ST,,omx-stockholm-30
+INVE-B.ST,,omx-stockholm-30
+LIFCO-B.ST,,omx-stockholm-30
+NIBE-B.ST,,omx-stockholm-30
+NDA-SE.ST,,omx-stockholm-30
+SAAB-B.ST,,omx-stockholm-30
+SAND.ST,,omx-stockholm-30
+SCA-B.ST,,omx-stockholm-30
+SEB-A.ST,,omx-stockholm-30
+SKA-B.ST,,omx-stockholm-30
+SKF-B.ST,,omx-stockholm-30
+SWED-A.ST,,omx-stockholm-30
+TEL2-B.ST,,omx-stockholm-30
+TELIA.ST,,omx-stockholm-30
+VOLV-B.ST,,omx-stockholm-30
+ELISA.HE,,omx-helsinki-25
+FORTUM.HE,,omx-helsinki-25
+HIAB.HE,,omx-helsinki-25
+HUH1V.HE,,omx-helsinki-25
+KALMAR.HE,,omx-helsinki-25
+KEMIRA.HE,,omx-helsinki-25
+KESKOB.HE,,omx-helsinki-25
+KNEBV.HE,,omx-helsinki-25
+KCR.HE,,omx-helsinki-25
+MANTA.HE,,omx-helsinki-25
+METSO.HE,,omx-helsinki-25
+NESTE.HE,,omx-helsinki-25
+NOKIA.HE,,omx-helsinki-25
+TYRES.HE,,omx-helsinki-25
+ORNBV.HE,,omx-helsinki-25
+OUT1V.HE,,omx-helsinki-25
+QTCOM.HE,,omx-helsinki-25
+SAMPO.HE,,omx-helsinki-25
+STERV.HE,,omx-helsinki-25
+TIETO.HE,,omx-helsinki-25
+UPM.HE,,omx-helsinki-25
+VALMT.HE,,omx-helsinki-25
+WRT1V.HE,,omx-helsinki-25
+BHP.AX,,large-cap
+RY.TO,,large-cap
+0700.HK,,large-cap
+9988.HK,,large-cap
+600519.SS,,large-cap
+601288.SS,,large-cap
+601398.SS,,large-cap
+601857.SS,,large-cap
+601939.SS,,large-cap
+601988.SS,,large-cap
+2222.SR,,large-cap
+000660.KS,,large-cap
+005930.KS,,large-cap
+RO.SW,,large-cap
+2330.TW,,large-cap
+2454.TW,,large-cap
+SPCX,Space Exploration Technologies Corp.,large-cap
+BRK-A,Berkshire Hathaway Inc.,large-cap
+YPFD.BA,,large-cap
+ALL.AX,,large-cap
+ANZ.AX,,large-cap
+BXB.AX,,large-cap
+CBA.AX,,large-cap
+COL.AX,,large-cap
+CPU.AX,,large-cap
+CSL.AX,,large-cap
+EVN.AX,,large-cap
+FMG.AX,,large-cap
+GMG.AX,,large-cap
+IAG.AX,,large-cap
+MQG.AX,,large-cap
+NAB.AX,,large-cap
+NST.AX,,large-cap
+ORG.AX,,large-cap
+PME.AX,,large-cap
+QBE.AX,,large-cap
+REA.AX,,large-cap
+S32.AX,,large-cap
+SCG.AX,,large-cap
+SGH.AX,,large-cap
+SIG.AX,,large-cap
+SOL.AX,,large-cap
+STO.AX,,large-cap
+SUN.AX,,large-cap
+TCL.AX,,large-cap
+TLS.AX,,large-cap
+TPG.AX,,large-cap
+WBC.AX,,large-cap
+WDS.AX,,large-cap
+WES.AX,,large-cap
+WOW.AX,,large-cap
+BG.VI,,large-cap
+EBS.VI,,large-cap
+OMV.VI,,large-cap
+RBI.VI,,large-cap
+STR.VI,,large-cap
+VER.VI,,large-cap
+BEP,,large-cap
+BIP,,large-cap
+BNT,,large-cap
+RNR,,large-cap
+ABEV3.SA,,large-cap
+AXIA3.SA,,large-cap
+B3SA3.SA,,large-cap
+BBAS3.SA,,large-cap
+BBDC3.SA,,large-cap
+BBDC4.SA,,large-cap
+BBSE3.SA,,large-cap
+BPAC11.SA,,large-cap
+CMIG3.SA,,large-cap
+CPFE3.SA,,large-cap
+CPLE3.SA,,large-cap
+CXSE3.SA,,large-cap
+EMBJ3.SA,,large-cap
+ENEV3.SA,,large-cap
+EQTL3.SA,,large-cap
+ITSA3.SA,,large-cap
+ITSA4.SA,,large-cap
+ITUB4.SA,,large-cap
+PETR3.SA,,large-cap
+PETR4.SA,,large-cap
+PRIO3.SA,,large-cap
+RDOR3.SA,,large-cap
+RENT3.SA,,large-cap
+SANB11.SA,,large-cap
+SBSP3.SA,,large-cap
+SUZB3.SA,,large-cap
+VALE3.SA,,large-cap
+VIVT3.SA,,large-cap
+WEGE3.SA,,large-cap
+VIK,,large-cap
+H.TO,,large-cap
+K.TO,,large-cap
+L.TO,,large-cap
+T.TO,,large-cap
+X.TO,,large-cap
+BN.TO,,large-cap
+CM.TO,,large-cap
+CP.TO,,large-cap
+FM.TO,,large-cap
+MG.TO,,large-cap
+NA.TO,,large-cap
+SU.TO,,large-cap
+TD.TO,,large-cap
+WN.TO,,large-cap
+ABX.TO,,large-cap
+AEM.TO,,large-cap
+AGI.TO,,large-cap
+ALA.TO,,large-cap
+ATD.TO,,large-cap
+BCE.TO,,large-cap
+BMO.TO,,large-cap
+BNS.TO,,large-cap
+CCO.TO,,large-cap
+CGG.TO,,large-cap
+CLS.TO,,large-cap
+CNQ.TO,,large-cap
+CNR.TO,,large-cap
+CSU.TO,,large-cap
+CVE.TO,,large-cap
+DOL.TO,,large-cap
+EMA.TO,,large-cap
+ENB.TO,,large-cap
+EQX.TO,,large-cap
+FFH.TO,,large-cap
+FNV.TO,,large-cap
+FTS.TO,,large-cap
+FTT.TO,,large-cap
+GFL.TO,,large-cap
+GWO.TO,,large-cap
+HBM.TO,,large-cap
+IAG.TO,,large-cap
+IFC.TO,,large-cap
+IGM.TO,,large-cap
+IMG.TO,,large-cap
+IMO.TO,,large-cap
+IVN.TO,,large-cap
+LUG.TO,,large-cap
+LUN.TO,,large-cap
+MFC.TO,,large-cap
+MRU.TO,,large-cap
+NTR.TO,,large-cap
+POW.TO,,large-cap
+PPL.TO,,large-cap
+QSR.TO,,large-cap
+SAP.TO,,large-cap
+SLF.TO,,large-cap
+TIH.TO,,large-cap
+TOU.TO,,large-cap
+TRP.TO,,large-cap
+WCN.TO,,large-cap
+WCP.TO,,large-cap
+WPM.TO,,large-cap
+WSP.TO,,large-cap
+GMIN.TO,,large-cap
+PAAS.TO,,large-cap
+BBD-A.TO,,large-cap
+BBD-B.TO,,large-cap
+CCL-A.TO,,large-cap
+CCL-B.TO,,large-cap
+GIB-A.TO,,large-cap
+QBR-A.TO,,large-cap
+RCI-A.TO,,large-cap
+RCI-B.TO,,large-cap
+QSP-UN.TO,,large-cap
+TECK-A.TO,,large-cap
+TECK-B.TO,,large-cap
+FN,,large-cap
+NU,,large-cap
+BCI.SN,,large-cap
+LTM.SN,,large-cap
+CHILE.SN,,large-cap
+SQM-A.SN,,large-cap
+SQM-B.SN,,large-cap
+FALABELLA.SN,,large-cap
+BSANTANDER.SN,,large-cap
+0100.HK,,large-cap
+0981.HK,,large-cap
+1024.HK,,large-cap
+1179.HK,,large-cap
+1209.HK,,large-cap
+1347.HK,,large-cap
+1378.HK,,large-cap
+1548.HK,,large-cap
+1698.HK,,large-cap
+1801.HK,,large-cap
+1810.HK,,large-cap
+2015.HK,,large-cap
+2020.HK,,large-cap
+2057.HK,,large-cap
+2268.HK,,large-cap
+2269.HK,,large-cap
+2382.HK,,large-cap
+2423.HK,,large-cap
+3690.HK,,large-cap
+3692.HK,,large-cap
+6618.HK,,large-cap
+9618.HK,,large-cap
+9888.HK,,large-cap
+9926.HK,,large-cap
+9961.HK,,large-cap
+9987.HK,,large-cap
+9992.HK,,large-cap
+9999.HK,,large-cap
+000001.SZ,,large-cap
+000063.SZ,,large-cap
+000100.SZ,,large-cap
+000166.SZ,,large-cap
+000301.SZ,,large-cap
+000333.SZ,,large-cap
+000338.SZ,,large-cap
+000408.SZ,,large-cap
+000425.SZ,,large-cap
+000538.SZ,,large-cap
+000568.SZ,,large-cap
+000617.SZ,,large-cap
+000630.SZ,,large-cap
+000651.SZ,,large-cap
+000657.SZ,,large-cap
+000725.SZ,,large-cap
+000776.SZ,,large-cap
+000792.SZ,,large-cap
+000807.SZ,,large-cap
+000858.SZ,,large-cap
+000895.SZ,,large-cap
+000938.SZ,,large-cap
+000958.SZ,,large-cap
+000977.SZ,,large-cap
+000988.SZ,,large-cap
+001232.SZ,,large-cap
+001248.SZ,,large-cap
+001280.SZ,,large-cap
+001309.SZ,,large-cap
+001399.SZ,,large-cap
+001965.SZ,,large-cap
+001979.SZ,,large-cap
+002001.SZ,,large-cap
+002008.SZ,,large-cap
+002027.SZ,,large-cap
+002028.SZ,,large-cap
+002050.SZ,,large-cap
+002080.SZ,,large-cap
+002142.SZ,,large-cap
+002156.SZ,,large-cap
+002179.SZ,,large-cap
+002202.SZ,,large-cap
+002230.SZ,,large-cap
+002241.SZ,,large-cap
+002281.SZ,,large-cap
+002311.SZ,,large-cap
+002352.SZ,,large-cap
+002353.SZ,,large-cap
+002371.SZ,,large-cap
+002384.SZ,,large-cap
+002415.SZ,,large-cap
+002436.SZ,,large-cap
+002460.SZ,,large-cap
+002463.SZ,,large-cap
+002466.SZ,,large-cap
+002475.SZ,,large-cap
+002493.SZ,,large-cap
+002594.SZ,,large-cap
+002600.SZ,,large-cap
+002602.SZ,,large-cap
+002648.SZ,,large-cap
+002653.SZ,,large-cap
+002714.SZ,,large-cap
+002736.SZ,,large-cap
+002837.SZ,,large-cap
+002851.SZ,,large-cap
+002916.SZ,,large-cap
+002938.SZ,,large-cap
+003816.SZ,,large-cap
+200625.SZ,,large-cap
+300014.SZ,,large-cap
+300015.SZ,,large-cap
+300033.SZ,,large-cap
+300059.SZ,,large-cap
+300124.SZ,,large-cap
+300274.SZ,,large-cap
+300308.SZ,,large-cap
+300394.SZ,,large-cap
+300408.SZ,,large-cap
+300433.SZ,,large-cap
+300442.SZ,,large-cap
+300475.SZ,,large-cap
+300476.SZ,,large-cap
+300498.SZ,,large-cap
+300502.SZ,,large-cap
+300604.SZ,,large-cap
+300620.SZ,,large-cap
+300661.SZ,,large-cap
+300750.SZ,,large-cap
+300757.SZ,,large-cap
+300760.SZ,,large-cap
+300857.SZ,,large-cap
+300999.SZ,,large-cap
+301165.SZ,,large-cap
+301200.SZ,,large-cap
+301308.SZ,,large-cap
+301666.SZ,,large-cap
+302132.SZ,,large-cap
+600000.SS,,large-cap
+600010.SS,,large-cap
+600011.SS,,large-cap
+600015.SS,,large-cap
+600016.SS,,large-cap
+600018.SS,,large-cap
+600019.SS,,large-cap
+600023.SS,,large-cap
+600025.SS,,large-cap
+600026.SS,,large-cap
+600028.SS,,large-cap
+600029.SS,,large-cap
+600030.SS,,large-cap
+600031.SS,,large-cap
+600036.SS,,large-cap
+600039.SS,,large-cap
+600048.SS,,large-cap
+600050.SS,,large-cap
+600089.SS,,large-cap
+600104.SS,,large-cap
+600111.SS,,large-cap
+600115.SS,,large-cap
+600150.SS,,large-cap
+600160.SS,,large-cap
+600176.SS,,large-cap
+600183.SS,,large-cap
+600188.SS,,large-cap
+600236.SS,,large-cap
+600276.SS,,large-cap
+600309.SS,,large-cap
+600346.SS,,large-cap
+600362.SS,,large-cap
+600406.SS,,large-cap
+600436.SS,,large-cap
+600482.SS,,large-cap
+600487.SS,,large-cap
+600489.SS,,large-cap
+600522.SS,,large-cap
+600547.SS,,large-cap
+600549.SS,,large-cap
+600584.SS,,large-cap
+600585.SS,,large-cap
+600600.SS,,large-cap
+600660.SS,,large-cap
+600673.SS,,large-cap
+600674.SS,,large-cap
+600690.SS,,large-cap
+600760.SS,,large-cap
+600795.SS,,large-cap
+600809.SS,,large-cap
+600875.SS,,large-cap
+600886.SS,,large-cap
+600887.SS,,large-cap
+600893.SS,,large-cap
+600900.SS,,large-cap
+600905.SS,,large-cap
+600919.SS,,large-cap
+600926.SS,,large-cap
+600930.SS,,large-cap
+600958.SS,,large-cap
+600989.SS,,large-cap
+600999.SS,,large-cap
+601006.SS,,large-cap
+601009.SS,,large-cap
+601012.SS,,large-cap
+601018.SS,,large-cap
+601066.SS,,large-cap
+601077.SS,,large-cap
+601088.SS,,large-cap
+601100.SS,,large-cap
+601111.SS,,large-cap
+601127.SS,,large-cap
+601138.SS,,large-cap
+601166.SS,,large-cap
+601168.SS,,large-cap
+601169.SS,,large-cap
+601186.SS,,large-cap
+601211.SS,,large-cap
+601225.SS,,large-cap
+601229.SS,,large-cap
+601318.SS,,large-cap
+601319.SS,,large-cap
+601328.SS,,large-cap
+601336.SS,,large-cap
+601390.SS,,large-cap
+601600.SS,,large-cap
+601601.SS,,large-cap
+601628.SS,,large-cap
+601633.SS,,large-cap
+601658.SS,,large-cap
+601668.SS,,large-cap
+601669.SS,,large-cap
+601688.SS,,large-cap
+601689.SS,,large-cap
+601698.SS,,large-cap
+601727.SS,,large-cap
+601728.SS,,large-cap
+601766.SS,,large-cap
+601800.SS,,large-cap
+601816.SS,,large-cap
+601818.SS,,large-cap
+601825.SS,,large-cap
+601838.SS,,large-cap
+601868.SS,,large-cap
+601869.SS,,large-cap
+601872.SS,,large-cap
+601881.SS,,large-cap
+601888.SS,,large-cap
+601898.SS,,large-cap
+601899.SS,,large-cap
+601916.SS,,large-cap
+601919.SS,,large-cap
+601985.SS,,large-cap
+601991.SS,,large-cap
+601995.SS,,large-cap
+601998.SS,,large-cap
+603019.SS,,large-cap
+603195.SS,,large-cap
+603228.SS,,large-cap
+603256.SS,,large-cap
+603259.SS,,large-cap
+603268.SS,,large-cap
+603288.SS,,large-cap
+603296.SS,,large-cap
+603501.SS,,large-cap
+603893.SS,,large-cap
+603986.SS,,large-cap
+603993.SS,,large-cap
+605117.SS,,large-cap
+605499.SS,,large-cap
+688002.SS,,large-cap
+688008.SS,,large-cap
+688012.SS,,large-cap
+688041.SS,,large-cap
+688072.SS,,large-cap
+688082.SS,,large-cap
+688111.SS,,large-cap
+688120.SS,,large-cap
+688126.SS,,large-cap
+688183.SS,,large-cap
+688256.SS,,large-cap
+688271.SS,,large-cap
+688313.SS,,large-cap
+688361.SS,,large-cap
+688396.SS,,large-cap
+688469.SS,,large-cap
+688498.SS,,large-cap
+688521.SS,,large-cap
+688525.SS,,large-cap
+688818.SS,,large-cap
+688825.SS,,large-cap
+688836.SS,,large-cap
+900948.SS,,large-cap
+FRO,,large-cap
+CEZ.PR,,large-cap
+ASND,,large-cap
+DSV.CO,,large-cap
+VWS.CO,,large-cap
+GMAB.CO,,large-cap
+TRYG.CO,,large-cap
+CARL-A.CO,,large-cap
+CARL-B.CO,,large-cap
+COLO-B.CO,,large-cap
+DANSKE.CO,,large-cap
+DEMANT.CO,,large-cap
+NOVO-B.CO,,large-cap
+NSIS-B.CO,,large-cap
+ORSTED.CO,,large-cap
+MAERSK-A.CO,,large-cap
+MAERSK-B.CO,,large-cap
+AS,,large-cap
+LI.PA,,large-cap
+ADP.PA,,large-cap
+BIM.PA,,large-cap
+CDI.PA,,large-cap
+DIM.PA,,large-cap
+FGR.PA,,large-cap
+GET.PA,,large-cap
+RXL.PA,,large-cap
+AMUN.PA,,large-cap
+INIO,,large-cap
+DWS.DE,,large-cap
+EBK.DE,,large-cap
+HEN.DE,,large-cap
+UN0.DE,,large-cap
+22UA.DE,,large-cap
+HLAG.DE,,large-cap
+P911.DE,,large-cap
+ETE.AT,,large-cap
+PPC.AT,,large-cap
+ALPHA.AT,,large-cap
+EUROB.AT,,large-cap
+TPEIR.AT,,large-cap
+0001.HK,,large-cap
+0002.HK,,large-cap
+0003.HK,,large-cap
+0006.HK,,large-cap
+0012.HK,,large-cap
+0019.HK,,large-cap
+0027.HK,,large-cap
+0066.HK,,large-cap
+0083.HK,,large-cap
+0175.HK,,large-cap
+0267.HK,,large-cap
+0288.HK,,large-cap
+0293.HK,,large-cap
+0316.HK,,large-cap
+0388.HK,,large-cap
+0625.HK,,large-cap
+0669.HK,,large-cap
+0688.HK,,large-cap
+0762.HK,,large-cap
+0823.HK,,large-cap
+0836.HK,,large-cap
+0883.HK,,large-cap
+0992.HK,,large-cap
+1038.HK,,large-cap
+1093.HK,,large-cap
+1109.HK,,large-cap
+1113.HK,,large-cap
+1177.HK,,large-cap
+1196.HK,,large-cap
+1299.HK,,large-cap
+1308.HK,,large-cap
+1888.HK,,large-cap
+1929.HK,,large-cap
+1972.HK,,large-cap
+1997.HK,,large-cap
+2259.HK,,large-cap
+2388.HK,,large-cap
+3808.HK,,large-cap
+6823.HK,,large-cap
+MOL.BD,,large-cap
+OTP.BD,,large-cap
+ABB.NS,,large-cap
+BEL.NS,,large-cap
+BSE.NS,,large-cap
+DLF.NS,,large-cap
+HAL.NS,,large-cap
+IOC.NS,,large-cap
+ITC.NS,,large-cap
+LTM.NS,,large-cap
+M&M.NS,,large-cap
+PFC.NS,,large-cap
+PNB.NS,,large-cap
+TCS.NS,,large-cap
+VBL.NS,,large-cap
+BHEL.NS,,large-cap
+BPCL.NS,,large-cap
+GAIL.NS,,large-cap
+INFY.NS,,large-cap
+IRFC.NS,,large-cap
+LICI.NS,,large-cap
+NTPC.NS,,large-cap
+ONGC.NS,,large-cap
+SBIN.NS,,large-cap
+TMCV.NS,,large-cap
+TMPV.NS,,large-cap
+VAML.NS,,large-cap
+VEDL.NS,,large-cap
+CANBK.NS,,large-cap
+CIPLA.NS,,large-cap
+DMART.NS,,large-cap
+ENRIN.NS,,large-cap
+GROWW.NS,,large-cap
+GVT&D.NS,,large-cap
+LODHA.NS,,large-cap
+NYKAA.NS,,large-cap
+PAYTM.NS,,large-cap
+TECHM.NS,,large-cap
+TITAN.NS,,large-cap
+TRENT.NS,,large-cap
+WIPRO.NS,,large-cap
+GRASIM.NS,,large-cap
+INDIGO.NS,,large-cap
+JIOFIN.NS,,large-cap
+MARICO.NS,,large-cap
+MARUTI.NS,,large-cap
+MEESHO.NS,,large-cap
+CGPOWER.NS,,large-cap
+DRREDDY.NS,,large-cap
+ETERNAL.NS,,large-cap
+HCLTECH.NS,,large-cap
+HDFCAMC.NS,,large-cap
+HYUNDAI.NS,,large-cap
+INDIANB.NS,,large-cap
+MANKIND.NS,,large-cap
+POLYCAB.NS,,large-cap
+SBILIFE.NS,,large-cap
+SIEMENS.NS,,large-cap
+TATACAP.NS,,large-cap
+ADANIENT.NS,,large-cap
+AXISBANK.NS,,large-cap
+BOSCHLTD.NS,,large-cap
+CHOLAFIN.NS,,large-cap
+DIVISLAB.NS,,large-cap
+HDFCBANK.NS,,large-cap
+HDFCLIFE.NS,,large-cap
+HINDALCO.NS,,large-cap
+HINDZINC.NS,,large-cap
+ICICIAMC.NS,,large-cap
+INDHOTEL.NS,,large-cap
+JSWSTEEL.NS,,large-cap
+LENSKART.NS,,large-cap
+LGEINDIA.NS,,large-cap
+LLOYDSME.NS,,large-cap
+RELIANCE.NS,,large-cap
+SBIFUNDS.NS,,large-cap
+TVSMOTOR.NS,,large-cap
+UNITDSPR.NS,,large-cap
+ABCAPITAL.NS,,large-cap
+BRITANNIA.NS,,large-cap
+COALINDIA.NS,,large-cap
+EICHERMOT.NS,,large-cap
+ICICIBANK.NS,,large-cap
+KOTAKBANK.NS,,large-cap
+MOTHERSON.NS,,large-cap
+NESTLEIND.NS,,large-cap
+POWERGRID.NS,,large-cap
+SOLARINDS.NS,,large-cap
+SUNPHARMA.NS,,large-cap
+TATAPOWER.NS,,large-cap
+TATASTEEL.NS,,large-cap
+UNIONBANK.NS,,large-cap
+ZYDUSLIFE.NS,,large-cap
+ADANIENSOL.NS,,large-cap
+ADANIGREEN.NS,,large-cap
+ADANIPOWER.NS,,large-cap
+APOLLOHOSP.NS,,large-cap
+ASIANPAINT.NS,,large-cap
+AUROPHARMA.NS,,large-cap
+BAJAJ-AUTO.NS,,large-cap
+BAJAJFINSV.NS,,large-cap
+BAJAJHLDNG.NS,,large-cap
+BAJFINANCE.NS,,large-cap
+BANKBARODA.NS,,large-cap
+BHARTIARTL.NS,,large-cap
+CUMMINSIND.NS,,large-cap
+GMRAIRPORT.NS,,large-cap
+HEROMOTOCO.NS,,large-cap
+HINDUNILVR.NS,,large-cap
+INDUSTOWER.NS,,large-cap
+JINDALSTEL.NS,,large-cap
+LAURUSLABS.NS,,large-cap
+MUTHOOTFIN.NS,,large-cap
+PIDILITIND.NS,,large-cap
+POWERINDIA.NS,,large-cap
+SHRIRAMFIN.NS,,large-cap
+TORNTPHARM.NS,,large-cap
+ULTRACEMCO.NS,,large-cap
+AMMN.JK,,large-cap
+ASII.JK,,large-cap
+BBCA.JK,,large-cap
+BBRI.JK,,large-cap
+BMRI.JK,,large-cap
+BREN.JK,,large-cap
+BYAN.JK,,large-cap
+DCII.JK,,large-cap
+TLKM.JK,,large-cap
+AER,,large-cap
+JHX,,large-cap
+ICLR,,large-cap
+JAZZ,,large-cap
+A5G.IR,,large-cap
+KRX.IR,,large-cap
+KRZ.IR,,large-cap
+RYA.IR,,large-cap
+BIRG.IR,,large-cap
+CHKP,,large-cap
+AZRG.TA,,large-cap
+DSCT.TA,,large-cap
+ESLT.TA,,large-cap
+HARL.TA,,large-cap
+LUMI.TA,,large-cap
+MMHD.TA,,large-cap
+MZTF.TA,,large-cap
+NVMI.TA,,large-cap
+PHOE.TA,,large-cap
+POLI.TA,,large-cap
+TEVA.TA,,large-cap
+TSEM.TA,,large-cap
+BSP,,large-cap
+G.MI,,large-cap
+MB.MI,,large-cap
+BPE.MI,,large-cap
+FBK.MI,,large-cap
+LDO.MI,,large-cap
+PRY.MI,,large-cap
+PST.MI,,large-cap
+REC.MI,,large-cap
+SRG.MI,,large-cap
+TIT.MI,,large-cap
+TRN.MI,,large-cap
+UNI.MI,,large-cap
+BAMI.MI,,large-cap
+BMED.MI,,large-cap
+BMPS.MI,,large-cap
+MONC.MI,,large-cap
+TPRO.MI,,large-cap
+285A.T,,large-cap
+4062.T,,large-cap
+4091.T,,large-cap
+4612.T,,large-cap
+4684.T,,large-cap
+5016.T,,large-cap
+6383.T,,large-cap
+6525.T,,large-cap
+7167.T,,large-cap
+7181.T,,large-cap
+7182.T,,large-cap
+7532.T,,large-cap
+7550.T,,large-cap
+7936.T,,large-cap
+8113.T,,large-cap
+8421.T,,large-cap
+8473.T,,large-cap
+8593.T,,large-cap
+9435.T,,large-cap
+9697.T,,large-cap
+SPOT,,large-cap
+TIGO,,large-cap
+1023.KL,,large-cap
+1155.KL,,large-cap
+1295.KL,,large-cap
+5225.KL,,large-cap
+5285.KL,,large-cap
+5347.KL,,large-cap
+5819.KL,,large-cap
+6742.KL,,large-cap
+8869.KL,,large-cap
+AC.MX,,large-cap
+AMXB.MX,,large-cap
+GAPB.MX,,large-cap
+BIMBOA.MX,,large-cap
+KOFUBL.MX,,large-cap
+WALMEX.MX,,large-cap
+FEMSAUBD.MX,,large-cap
+PE&OLES.MX,,large-cap
+CEMEXCPO.MX,,large-cap
+GCARSOA1.MX,,large-cap
+GFINBURO.MX,,large-cap
+GFNORTEO.MX,,large-cap
+GMEXICOB.MX,,large-cap
+FIBRAPL14.MX,,large-cap
+JBS,,large-cap
+CVC.AS,,large-cap
+MICC.AS,,large-cap
+FPH.NZ,,large-cap
+DNB.OL,,large-cap
+GJF.OL,,large-cap
+KOG.OL,,large-cap
+NHY.OL,,large-cap
+TEL.OL,,large-cap
+VAR.OL,,large-cap
+YAR.OL,,large-cap
+AKER.OL,,large-cap
+EQNR.OL,,large-cap
+MOWI.OL,,large-cap
+AKRBP.OL,,large-cap
+BAP,,large-cap
+EBP.WA,,large-cap
+ING.WA,,large-cap
+KGH.WA,,large-cap
+LPP.WA,,large-cap
+MBK.WA,,large-cap
+PEO.WA,,large-cap
+PKN.WA,,large-cap
+PKO.WA,,large-cap
+PZU.WA,,large-cap
+BCP.LS,,large-cap
+EDP.LS,,large-cap
+JMT.LS,,large-cap
+GALP.LS,,large-cap
+IQCD.QA,,large-cap
+ORDS.QA,,large-cap
+QIBK.QA,,large-cap
+QNBK.QA,,large-cap
+1010.SR,,large-cap
+1050.SR,,large-cap
+1060.SR,,large-cap
+1080.SR,,large-cap
+1090.SR,,large-cap
+1120.SR,,large-cap
+1150.SR,,large-cap
+1180.SR,,large-cap
+1211.SR,,large-cap
+2010.SR,,large-cap
+2020.SR,,large-cap
+2082.SR,,large-cap
+2280.SR,,large-cap
+4013.SR,,large-cap
+4280.SR,,large-cap
+5110.SR,,large-cap
+7010.SR,,large-cap
+7020.SR,,large-cap
+7203.SR,,large-cap
+FLEX,,large-cap
+GRAB,,large-cap
+BN4.SI,,large-cap
+C6L.SI,,large-cap
+D05.SI,,large-cap
+F34.SI,,large-cap
+G07.SI,,large-cap
+O39.SI,,large-cap
+S63.SI,,large-cap
+S68.SI,,large-cap
+U11.SI,,large-cap
+Z74.SI,,large-cap
+C38U.SI,,large-cap
+ABG.JO,,large-cap
+ANG.JO,,large-cap
+CPI.JO,,large-cap
+DSY.JO,,large-cap
+FSR.JO,,large-cap
+GFI.JO,,large-cap
+HAR.JO,,large-cap
+IMP.JO,,large-cap
+MTN.JO,,large-cap
+NPN.JO,,large-cap
+SBK.JO,,large-cap
+SHP.JO,,large-cap
+VAL.JO,,large-cap
+VOD.JO,,large-cap
+000150.KS,,large-cap
+000270.KS,,large-cap
+000810.KS,,large-cap
+003550.KS,,large-cap
+003670.KS,,large-cap
+005380.KS,,large-cap
+005490.KS,,large-cap
+006400.KS,,large-cap
+006800.KS,,large-cap
+009150.KS,,large-cap
+009540.KS,,large-cap
+010120.KS,,large-cap
+010130.KS,,large-cap
+010140.KS,,large-cap
+010950.KS,,large-cap
+011070.KS,,large-cap
+011200.KS,,large-cap
+012330.KS,,large-cap
+012450.KS,,large-cap
+015760.KS,,large-cap
+017670.KS,,large-cap
+018260.KS,,large-cap
+024110.KS,,large-cap
+028260.KS,,large-cap
+032830.KS,,large-cap
+033780.KS,,large-cap
+034020.KS,,large-cap
+034730.KS,,large-cap
+035420.KS,,large-cap
+035720.KS,,large-cap
+042660.KS,,large-cap
+042700.KS,,large-cap
+051910.KS,,large-cap
+055550.KS,,large-cap
+066570.KS,,large-cap
+068270.KS,,large-cap
+079550.KS,,large-cap
+086280.KS,,large-cap
+086790.KS,,large-cap
+096770.KS,,large-cap
+105560.KS,,large-cap
+138040.KS,,large-cap
+196170.KQ,,large-cap
+207940.KS,,large-cap
+267250.KS,,large-cap
+267260.KS,,large-cap
+272210.KS,,large-cap
+298040.KS,,large-cap
+316140.KS,,large-cap
+329180.KS,,large-cap
+373220.KS,,large-cap
+402340.KS,,large-cap
+SOBI.ST,,large-cap
+EPI-B.ST,,large-cap
+SHB-B.ST,,large-cap
+SKF-A.ST,,large-cap
+ATCO-B.ST,,large-cap
+ERIC-A.ST,,large-cap
+INDU-A.ST,,large-cap
+INVE-A.ST,,large-cap
+LATO-B.ST,,large-cap
+LUND-B.ST,,large-cap
+SSAB-A.ST,,large-cap
+SSAB-B.ST,,large-cap
+TEL2-A.ST,,large-cap
+VOLV-A.ST,,large-cap
+ESSITY-A.ST,,large-cap
+ONON,,large-cap
+SDZ.SW,,large-cap
+UHR.SW,,large-cap
+AMRZ.SW,,large-cap
+BAER.SW,,large-cap
+BCVN.SW,,large-cap
+BEAN.SW,,large-cap
+EMSN.SW,,large-cap
+GALD.SW,,large-cap
+HBAN.SW,,large-cap
+LISN.SW,,large-cap
+SCHN.SW,,large-cap
+SGSN.SW,,large-cap
+SPSN.SW,,large-cap
+STMN.SW,,large-cap
+VACN.SW,,large-cap
+1216.TW,,large-cap
+1301.TW,,large-cap
+1303.TW,,large-cap
+1326.TW,,large-cap
+2059.TW,,large-cap
+2301.TW,,large-cap
+2303.TW,,large-cap
+2308.TW,,large-cap
+2317.TW,,large-cap
+2327.TW,,large-cap
+2344.TW,,large-cap
+2345.TW,,large-cap
+2357.TW,,large-cap
+2360.TW,,large-cap
+2368.TW,,large-cap
+2379.TW,,large-cap
+2382.TW,,large-cap
+2383.TW,,large-cap
+2395.TW,,large-cap
+2408.TW,,large-cap
+2412.TW,,large-cap
+2449.TW,,large-cap
+2603.TW,,large-cap
+2801.TW,,large-cap
+2880.TW,,large-cap
+2881.TW,,large-cap
+2882.TW,,large-cap
+2883.TW,,large-cap
+2884.TW,,large-cap
+2885.TW,,large-cap
+2886.TW,,large-cap
+2887.TW,,large-cap
+2890.TW,,large-cap
+2891.TW,,large-cap
+2892.TW,,large-cap
+3008.TW,,large-cap
+3017.TW,,large-cap
+3034.TW,,large-cap
+3037.TW,,large-cap
+3045.TW,,large-cap
+3189.TW,,large-cap
+3231.TW,,large-cap
+3443.TW,,large-cap
+3481.TW,,large-cap
+3653.TW,,large-cap
+3661.TW,,large-cap
+3665.TW,,large-cap
+3711.TW,,large-cap
+4904.TW,,large-cap
+5880.TW,,large-cap
+6446.TW,,large-cap
+6505.TW,,large-cap
+6669.TW,,large-cap
+6770.TW,,large-cap
+7769.TW,,large-cap
+8046.TW,,large-cap
+5274.TWO,,large-cap
+5347.TWO,,large-cap
+5904.TWO,,large-cap
+6223.TWO,,large-cap
+6274.TWO,,large-cap
+6488.TWO,,large-cap
+8299.TWO,,large-cap
+AOT.BK,,large-cap
+BBL.BK,,large-cap
+KTB.BK,,large-cap
+PTT.BK,,large-cap
+SCB.BK,,large-cap
+GULF.BK,,large-cap
+TRUE.BK,,large-cap
+CPALL.BK,,large-cap
+DELTA.BK,,large-cap
+KBANK.BK,,large-cap
+PTTEP.BK,,large-cap
+ADVANC.BK,,large-cap
+ASELS.IS,,large-cap
+ENKAI.IS,,large-cap
+GARAN.IS,,large-cap
+KCHOL.IS,,large-cap
+TUPRS.IS,,large-cap
+SN,,large-cap
+CNH,,large-cap
+FTI,,large-cap
+NVT,,large-cap
+FERG,,large-cap
+ROIV,,large-cap
+SDLF.L,,large-cap
+WISE.L,,large-cap
+H,Hyatt Hotels Corporation,large-cap
+P,Everpure Inc.,large-cap
+R,"Ryder System, Inc.",large-cap
+U,Unity Software Inc.,large-cap
+W,Wayfair Inc.,large-cap
+AA,Alcoa Corporation,large-cap
+AR,Antero Resources Corporation,large-cap
+BE,Bloom Energy Corporation,large-cap
+BJ,"BJ's Wholesale Club Holdings, Inc.",large-cap
+CG,The Carlyle Group Inc.,large-cap
+CR,Crane Co.,large-cap
+CW,Curtiss-Wright Corporation,large-cap
+DT,"Dynatrace, Inc.",large-cap
+ET,Energy Transfer LP,large-cap
+GH,"Guardant Health, Inc.",large-cap
+PR,Permian Resources Corporation,large-cap
+PS,Pershing Square Inc.,large-cap
+RS,Reliance Steel & Aluminum Co.,large-cap
+SF,Stifel Financial Corp.,large-cap
+TW,"Tradeweb Markets, Inc. Class A",large-cap
+UI,Ubiquiti Inc.,large-cap
+VG,Venture Global Inc.,large-cap
+ZM,"Zoom Video Communications, Inc.",large-cap
+AFG,"American Financial Group, Inc.",large-cap
+AHR,American Healthcare REIT Inc.,large-cap
+AIT,"Applied Industrial Technologies, Inc.",large-cap
+AMH,American Homes 4 Rent,large-cap
+APG,APi Group Corporation,large-cap
+ARW,"Arrow Electronics, Inc.",large-cap
+ATI,ATI Inc.,large-cap
+BAH,Booz Allen Hamilton Holding Corporation Class A,large-cap
+BAM,Brookfield Asset Management Ltd.,large-cap
+BNY,The Bank of New York Mellon Corporation,large-cap
+BSY,"Bentley Systems, Incorporated Class B",large-cap
+BWA,BorgWarner Inc.,large-cap
+CCK,"Crown Holdings, Inc.",large-cap
+CDE,"Coeur Mining, Inc.",large-cap
+CET,Central Securities Corp.,large-cap
+CLH,"Clean Harbors, Inc.",large-cap
+CNA,CNA Financial Corporation,large-cap
+CQP,"Cheniere Energy Partners, L.P.",large-cap
+CRS,Carpenter Technology Corporation,large-cap
+CSL,Carlisle Companies Incorporated,large-cap
+DCI,"Donaldson Company, Inc.",large-cap
+DDS,"Dillard's, Inc.",large-cap
+DKS,"Dick's Sporting Goods, Inc.",large-cap
+DTM,DT Midstream Inc.,large-cap
+EGP,"EastGroup Properties, Inc.",large-cap
+EHC,Encompass Health Corporation,large-cap
+ELS,"Equity LifeStyle Properties, Inc.",large-cap
+EPD,Enterprise Products Partners L.P.,large-cap
+EQH,"Equitable Holdings, Inc.",large-cap
+EVR,Evercore Inc.,large-cap
+FHN,First Horizon Corporation,large-cap
+FIG,Figma Inc.,large-cap
+FLS,Flowserve Corporation,large-cap
+FNF,"Fidelity National Financial, Inc.",large-cap
+GFS,GlobalFoundries Inc.,large-cap
+GGG,Graco Inc.,large-cap
+GME,GameStop Corp.,large-cap
+HEI,HEICO Corporation,large-cap
+IOT,Samsara Inc.,large-cap
+ITT,ITT Inc.,large-cap
+JAN,"Janus Living, Inc.",large-cap
+JEF,Jefferies Financial Group Inc.,large-cap
+JLL,Jones Lang LaSalle Incorporated,large-cap
+KNX,Knight-Swift Transportation Holdings Inc.,large-cap
+LNG,"Cheniere Energy, Inc.",large-cap
+LTH,Life Time Group Holdings Inc.,large-cap
+MDB,"MongoDB, Inc. Class A",large-cap
+MKL,Markel Corporation,large-cap
+MLI,"Mueller Industries, Inc.",large-cap
+MTZ,"MasTec, Inc.",large-cap
+NET,"Cloudflare, Inc.",large-cap
+NLY,"Annaly Capital Management, Inc.",large-cap
+NXT,Nextpower Inc.,large-cap
+NYT,New York Times Company Class A,large-cap
+OGE,OGE Energy Corp.,large-cap
+OHI,"Omega Healthcare Investors, Inc.",large-cap
+OVV,Ovintiv Inc. (DE),large-cap
+OWL,Blue Owl Capital Inc.,large-cap
+PAA,"Plains All American Pipeline, L.P.",large-cap
+PAG,"Penske Automotive Group, Inc.",large-cap
+PEN,"Penumbra, Inc.",large-cap
+QXO,QXO Inc.,large-cap
+RBA,"RB Global, Inc.",large-cap
+RBC,RBC Bearings Incorporated,large-cap
+RGA,"Reinsurance Group of America, Incorporated",large-cap
+RKT,"Rocket Companies, Inc.",large-cap
+RPM,RPM International Inc.,large-cap
+RRC,Range Resources Corporation,large-cap
+RRX,Regal Rexnord Corporation,large-cap
+SCI,Service Corporation International,large-cap
+SGI,Somnigroup International Inc.,large-cap
+SNX,TD SYNNEX Corporation,large-cap
+SSB,SouthState Bank Corp.,large-cap
+SUI,"Sun Communities, Inc.",large-cap
+SYM,Symbotic Inc.,large-cap
+TEM,Tempus AI Inc.,large-cap
+THC,Tenet Healthcare Corporation,large-cap
+TLN,Talen Energy Corporation,large-cap
+TOL,"Toll Brothers, Inc.",large-cap
+TRU,TransUnion,large-cap
+TTC,The Toro Company,large-cap
+ULS,UL Solutions Inc.,large-cap
+UNM,Unum Group,large-cap
+VRT,Vertiv Holdings Co,large-cap
+WCC,"WESCO International, Inc.",large-cap
+WES,"Western Midstream Partners, LP",large-cap
+WMG,Warner Music Group Corp. Class A,large-cap
+WPC,W. P. Carey Inc.,large-cap
+WSO,"Watsco, Inc.",large-cap
+WTS,"Watts Water Technologies, Inc. Class A",large-cap
+WWD,"Woodward, Inc.",large-cap
+XPO,"XPO, Inc.",large-cap
+AFRM,"Affirm Holdings, Inc.",large-cap
+AGNC,AGNC Investment Corp.,large-cap
+ALAB,Astera Labs Inc.,large-cap
+ALLY,Ally Financial Inc.,large-cap
+ALSN,"Allison Transmission Holdings, Inc.",large-cap
+ARCC,Ares Capital Corporation,large-cap
+ARMK,Aramark,large-cap
+ARXS,Arxis Inc.,large-cap
+ASTS,"AST SpaceMobile, Inc.",large-cap
+AVTR,"Avantor, Inc.",large-cap
+BBIO,"BridgeBio Pharma, Inc.",large-cap
+BEPC,Brookfield Renewable Corporation,large-cap
+BMNR,BitMine Immersion Technologies Inc.,large-cap
+BMRN,BioMarin Pharmaceutical Inc.,large-cap
+BTSG,BrightSpring Health Services Inc.,large-cap
+BURL,"Burlington Stores, Inc.",large-cap
+BWXT,"BWX Technologies, Inc.",large-cap
+CACI,CACI International Inc,large-cap
+CART,Maplebear Inc.,large-cap
+CASY,"Casey's General Stores, Inc.",large-cap
+CBRS,Cerebras Systems Inc.,large-cap
+CHYM,Chime Financial Inc.,large-cap
+COHR,"Coherent, Inc.",large-cap
+COKE,"Coca-Cola Consolidated, Inc.",large-cap
+CRBG,Corebridge Financial Inc.,large-cap
+CRCL,Circle Internet Group Inc.,large-cap
+CRDO,Credo Technology Group Holding Ltd,large-cap
+CRWV,CoreWeave Inc.,large-cap
+CUBE,CubeSmart,large-cap
+DINO,HF Sinclair Corporation,large-cap
+DOCN,"DigitalOcean Holdings, Inc.",large-cap
+DOCU,"DocuSign, Inc.",large-cap
+ECHO,EchoStar Corporation,large-cap
+ELAN,Elanco Animal Health Incorporat,large-cap
+ENSG,"The Ensign Group, Inc.",large-cap
+ENTG,"Entegris, Inc.",large-cap
+EWBC,"East West Bancorp, Inc.",large-cap
+EXEL,"Exelixis, Inc.",large-cap
+FDXF,FedEx Freight Holding Company Inc.,large-cap
+FIVE,"Five Below, Inc.",large-cap
+FLUT,Flutter Entertainment plc,large-cap
+FROG,JFrog Ltd.,large-cap
+FTAI,FTAI Aviation Ltd.,large-cap
+GKOS,Glaukos Corp,large-cap
+GLPI,"Gaming and Leisure Properties, Inc.",large-cap
+GSAT,"Globalstar, Inc.",large-cap
+GWRE,"Guidewire Software, Inc.",large-cap
+HALO,"Halozyme Therapeutics, Inc.",large-cap
+HONA,Honeywell Aerospace Inc.,large-cap
+HUBS,"HubSpot, Inc.",large-cap
+ILMN,"Illumina, Inc.",large-cap
+IONQ,IonQ Inc.,large-cap
+KYMR,"Kymera Therapeutics, Inc.",large-cap
+LAMR,Lamar Advertising Company,large-cap
+LECO,"Lincoln Electric Holdings, Inc.",large-cap
+LFUS,"Littelfuse, Inc.",large-cap
+LITE,Lumentum Holdings Inc.,large-cap
+LPLA,LPL Financial Holdings Inc.,large-cap
+LSCC,Lattice Semiconductor Corporation,large-cap
+MAIR,Madison Air Solutions Corporation,large-cap
+MANH,"Manhattan Associates, Inc.",large-cap
+MDLN,Medline Inc.,large-cap
+MEDP,"Medpace Holdings, Inc.",large-cap
+MKSI,"MKS Instruments, Inc.",large-cap
+MPLX,MPLX Lp,large-cap
+MTSI,"MACOM Technology Solutions Holdings, Inc.",large-cap
+NBIX,"Neurocrine Biosciences, Inc.",large-cap
+NTNX,"Nutanix, Inc. Class A",large-cap
+NTRA,"Natera, Inc.",large-cap
+OKTA,"Okta, Inc. Class A",large-cap
+ONTO,"Onto Innovation, Inc.",large-cap
+PCOR,Procore Technologies Inc.,large-cap
+PCVX,"Vaxcyte, Inc.",large-cap
+PFGC,Performance Food Group Company,large-cap
+PINS,"Pinterest, Inc.",large-cap
+PNFP,"Pinnacle Financial Partners, Inc.",large-cap
+RBLX,Roblox Corporation,large-cap
+RBRK,Rubrik Inc.,large-cap
+RDDT,Reddit Inc.,large-cap
+RGEN,Repligen Corporation,large-cap
+RGLD,"Royal Gold, Inc.",large-cap
+RIVN,Rivian Automotive Inc.,large-cap
+RKLB,Rocket Lab USA Inc.,large-cap
+RPRX,Royalty Pharma Plc Class A,large-cap
+RVMD,"Revolution Medicines, Inc.",large-cap
+RYAN,Ryan Specialty Holdings Inc.,large-cap
+SAIL,SailPoint Inc.,large-cap
+SCCO,Southern Copper Corporation,large-cap
+SEIC,SEI Investments Company,large-cap
+SIRI,Sirius XM Holdings Inc.,large-cap
+SITM,SiTime Corporation,large-cap
+SKYD,Skydance Corporation,large-cap
+SMMT,Summit Therapeutics Inc.,large-cap
+SMTC,Semtech Corporation,large-cap
+SNOW,"Snowflake, Inc.",large-cap
+SOFI,"SoFi Technologies, Inc.",large-cap
+SSNC,"SS&C Technologies Holdings, Inc.",large-cap
+SUNB,Sunbelt Rentals Holdings Inc.,large-cap
+TOST,Toast Inc.,large-cap
+TTEK,"Tetra Tech, Inc.",large-cap
+TWLO,Twilio Inc.,large-cap
+TXRH,"Texas Roadhouse, Inc.",large-cap
+UHAL,U-Haul Holding Company,large-cap
+UMBF,UMB Financial Corporation,large-cap
+USFD,US Foods Holding Corp.,large-cap
+UTHR,United Therapeutics Corporation,large-cap
+VEEV,Veeva Systems Inc Class A,large-cap
+VMRK,Vivmark Residential,large-cap
+VNOM,Viper Energy Partners LP,large-cap
+VYLR,Vylor Inc.,large-cap
+WTFC,Wintrust Financial Corporation,large-cap
+WTRG,"Essential Utilities, Inc.",large-cap
+BIO-B,Bio-Rad Laboratories Inc.,large-cap
+FCNCA,"First Citizens BancShares, Inc.",large-cap
+FWONA,Formula One Group,large-cap
+FWONK,Liberty Media Corporation,large-cap
+MOG-A,Moog Inc.,large-cap
+RIG,,mid-cap-switzerland
+CRSP,,mid-cap-switzerland
+SRAD,,mid-cap-switzerland
+GF.SW,,mid-cap-switzerland
+BKW.SW,,mid-cap-switzerland
+CFT.SW,,mid-cap-switzerland
+CLN.SW,,mid-cap-switzerland
+DAE.SW,,mid-cap-switzerland
+SMG.SW,,mid-cap-switzerland
+SQN.SW,,mid-cap-switzerland
+SUN.SW,,mid-cap-switzerland
+VZN.SW,,mid-cap-switzerland
+ACLN.SW,,mid-cap-switzerland
+ADEN.SW,,mid-cap-switzerland
+ALLN.SW,,mid-cap-switzerland
+ALSN.SW,,mid-cap-switzerland
+AVOL.SW,,mid-cap-switzerland
+BANB.SW,,mid-cap-switzerland
+BARN.SW,,mid-cap-switzerland
+BCGE.SW,,mid-cap-switzerland
+BEKN.SW,,mid-cap-switzerland
+BION.SW,,mid-cap-switzerland
+BOSN.SW,,mid-cap-switzerland
+BUCN.SW,,mid-cap-switzerland
+CMBN.SW,,mid-cap-switzerland
+COTN.SW,,mid-cap-switzerland
+DESN.SW,,mid-cap-switzerland
+DKSH.SW,,mid-cap-switzerland
+DOKA.SW,,mid-cap-switzerland
+EFGN.SW,,mid-cap-switzerland
+EMMN.SW,,mid-cap-switzerland
+FHZN.SW,,mid-cap-switzerland
+GALE.SW,,mid-cap-switzerland
+GRKP.SW,,mid-cap-switzerland
+HUBN.SW,,mid-cap-switzerland
+IFCN.SW,,mid-cap-switzerland
+IREN.SW,,mid-cap-switzerland
+KARN.SW,,mid-cap-switzerland
+LUKN.SW,,mid-cap-switzerland
+MOBN.SW,,mid-cap-switzerland
+MOVE.SW,,mid-cap-switzerland
+OERL.SW,,mid-cap-switzerland
+PSPN.SW,,mid-cap-switzerland
+SFSN.SW,,mid-cap-switzerland
+SFZN.SW,,mid-cap-switzerland
+SGKN.SW,,mid-cap-switzerland
+SIGN.SW,,mid-cap-switzerland
+SUNN.SW,,mid-cap-switzerland
+SWON.SW,,mid-cap-switzerland
+TECN.SW,,mid-cap-switzerland
+TEMN.SW,,mid-cap-switzerland
+TXGN.SW,,mid-cap-switzerland
+VAHN.SW,,mid-cap-switzerland
+VATN.SW,,mid-cap-switzerland
+VONN.SW,,mid-cap-switzerland
+WKBN.SW,,mid-cap-switzerland
+YPSN.SW,,mid-cap-switzerland
+SRAIL.SW,,mid-cap-switzerland
+ZUGER.SW,,mid-cap-switzerland
+PSI20.LS,PSI,world
+^ISEQ,ISEQ All Share,world
+GD.AT,Athens General,world
+OSEBX.OL,Oslo Benchmark,world
+XU100.IS,BIST 100,world
+^J200.JO,JSE Top 40,world
+USDCHF=X,USD/CHF,fx
+USDJPY=X,USD/JPY,fx
+USDCAD=X,USD/CAD,fx
+USDBRL=X,USD/BRL,fx
+^VIX9D,"VIX, 9 days",volatility
+^VIX3M,"VIX, 3 months",volatility
+^VIX6M,"VIX, 6 months",volatility
+^OVX,"OVX, crude oil",volatility
+^GVZ,"GVZ, gold",volatility

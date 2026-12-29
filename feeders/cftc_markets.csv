@@ -1,0 +1,50 @@
+market,code,name
+ES,13874A,E-mini S&P 500
+NQ,209742,E-mini Nasdaq-100
+YM,124603,E-mini Dow
+RTY,239742,E-mini Russell 2000
+NKD,240741,"Nikkei 225, in dollars"
+VX,1170E1,VIX
+ZT,042601,2-year Treasury note
+ZF,044601,5-year Treasury note
+ZN,043602,10-year Treasury note
+TN,043607,Ultra 10-year Treasury note
+ZB,020601,Treasury bond
+UB,020604,Ultra Treasury bond
+ZQ,045601,30-day federal funds
+SR3,134741,Three-month SOFR
+6E,099741,Euro
+6J,097741,Japanese yen
+6B,096742,British pound
+6A,232741,Australian dollar
+6C,090741,Canadian dollar
+6S,092741,Swiss franc
+6N,112741,New Zealand dollar
+6M,095741,Mexican peso
+DX,098662,US dollar index
+BTC,133741,Bitcoin
+CL,067651,WTI crude oil
+BZ,06765T,"Brent crude oil, last day financial"
+NG,023651,Natural gas
+HO,022651,Heating oil
+RB,111659,RBOB gasoline
+GC,088691,Gold
+SI,084691,Silver
+HG,085692,Copper
+PL,076651,Platinum
+PA,075651,Palladium
+ZC,002602,Corn
+ZS,005602,Soybeans
+ZW,001602,Chicago wheat
+KE,001612,Kansas City wheat
+ZL,007601,Soybean oil
+ZM,026603,Soybean meal
+LE,057642,Live cattle
+HE,054642,Lean hogs
+GF,061641,Feeder cattle
+KC,083731,Coffee
+SB,080732,Sugar no. 11
+CC,073732,Cocoa
+CT,033661,Cotton
+6L,102741,Brazilian real
+6Z,122741,South African rand
