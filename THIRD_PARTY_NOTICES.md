@@ -25,3 +25,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+The country codes and names in `feeders/areas.csv` were taken from the ISO 3166 list in [pycountry](https://github.com/pycountry/pycountry), which uses Debian's iso-codes. Both are under the LGPL 2.1. Kosovo and the euro area were added.
