@@ -32,8 +32,8 @@ You have to name the countries. The IMF forbids bulk downloads without permissio
 | `imf.gdp-growth` | Real GDP growth. Includes IMF projections, up to five years ahead | % a year | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=NGDP_RPCH&FREQUENCY=A` |
 | `imf.gdp-capita-ppp` | GDP per person at purchasing power. Includes IMF projections, up to five years ahead | international dollars | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=PPPPC&FREQUENCY=A` |
 | `imf.output-gap` | Output gap. Includes IMF projections, up to five years ahead | % of potential GDP | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=NGAP_NPGDP&FREQUENCY=A` |
-| `imf.cpi` | Consumer prices | % over a year | monthly | 1956 | used | `IMF.STA/CPI?INDEX_TYPE=CPI&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M` |
-| `imf.cpi-outlook` | Consumer prices. Includes IMF projections, up to five years ahead | % a year | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=PCPIPCH&FREQUENCY=A` |
+| `imf.cpi` | Consumer prices. Inflation | % over a year | monthly | 1956 | used | `IMF.STA/CPI?INDEX_TYPE=CPI&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M` |
+| `imf.cpi-outlook` | Consumer prices. Inflation. Includes IMF projections, up to five years ahead | % a year | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=PCPIPCH&FREQUENCY=A` |
 | `imf.unemployment-outlook` | Unemployment. National definition. Includes IMF projections, up to five years ahead | % of labour force | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=LUR&FREQUENCY=A` |
 | `imf.unemployment` | Unemployment | % of labour force | monthly | 1950 | used | `IMF.STA/LS?INDICATOR=U&TYPE_OF_TRANSFORMATION=PT&FREQUENCY=M` |
 | `imf.budget` | Budget balance. General government. Includes IMF projections, up to five years ahead | % of GDP | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=GGXCNL_NGDP&FREQUENCY=A` |
@@ -50,11 +50,11 @@ You have to name the countries. The IMF forbids bulk downloads without permissio
 | `imf.money-market` | Money market rate | % a year | monthly | 1954 | used | `IMF.STA/MFS_IR?INDICATOR=MMRT_RT_PT_A_PT&FREQUENCY=M` |
 | `imf.deposit` | Bank deposit rate. Maturity differs by country | % a year | monthly | 1953 | used | `IMF.STA/MFS_IR?INDICATOR=MFS135_RT_PT_A_PT&FREQUENCY=M` |
 | `imf.lending` | Bank lending rate | % a year | monthly | 1950 | used | `IMF.STA/MFS_IR?INDICATOR=MFS162_RT_PT_A_PT&FREQUENCY=M` |
-| `imf.equities` | Share price index | 2010 = 100 | monthly | 1970 | used | `IMF.STA/MFS_FMP?INDICATOR=EQTS&TYPE_OF_TRANSFORMATION=EOP_IX&FREQUENCY=M` |
-| `imf.fx` | Currency per US dollar average. Higher means a weaker currency | local currency | monthly | 1940 | used | `IMF.STA/ER?INDICATOR=XDC_USD&TYPE_OF_TRANSFORMATION=PA_RT&FREQUENCY=M` |
+| `imf.equities` | Share price index. Stock index | 2010 = 100 | monthly | 1970 | used | `IMF.STA/MFS_FMP?INDICATOR=EQTS&TYPE_OF_TRANSFORMATION=EOP_IX&FREQUENCY=M` |
+| `imf.fx` | Currency per US dollar average. Exchange rate. Higher means a weaker currency | local currency | monthly | 1940 | used | `IMF.STA/ER?INDICATOR=XDC_USD&TYPE_OF_TRANSFORMATION=PA_RT&FREQUENCY=M` |
 | `imf.reer` | Real effective exchange rate | 2010 = 100 | monthly | 1979 | used | `IMF.STA/EER?INDICATOR=REER_IX_RY2010_ACW_RCPI&FREQUENCY=M` |
 | `imf.ppp` | Purchasing power parity rate. Includes IMF projections, up to five years ahead | local currency per international dollar | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=PPPEX&FREQUENCY=A` |
-| `imf.cpi-harmonised` | Consumer prices, harmonised index (EU). Use this one for the euro area | % over a year | monthly | 1997 | used | `IMF.STA/CPI?INDEX_TYPE=HICP&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M` |
+| `imf.cpi-harmonised` | Consumer prices, harmonised index (EU). Inflation. Use this one for the euro area | % over a year | monthly | 1997 | used | `IMF.STA/CPI?INDEX_TYPE=HICP&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M` |
 | `imf.reserves-excluding-gold` | Currency reserves without gold | US dollars | monthly | 1950 | used | `IMF.STA/IL?INDICATOR=RXF11_REVS&UNIT=USD&FREQUENCY=M` |
 | `imf.gdp-capita` | GDP per person. Includes IMF projections, up to five years ahead | US dollars | yearly | 1980 | used | `IMF.RES/WEO?INDICATOR=NGDPDPC&FREQUENCY=A` |
 | `imf.gdp-real-quarterly` | Real GDP by quarter, seasonally adjusted. A level, so compute growth yourself. Some countries report only the unadjusted figure | local currency | quarterly | 1950 | used | `IMF.STA/QNEA?INDICATOR=B1GQ&PRICE_TYPE=Q&S_ADJUSTMENT=SA&TYPE_OF_TRANSFORMATION=XDC&FREQUENCY=Q` |

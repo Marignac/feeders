@@ -27,11 +27,11 @@ estr = feeders.get("ecb.estr", start="2026-01-01")
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ecb.curve-all` | Euro area par yields, all governments | % a year | daily | 2004 | used | `YC/B.U2.EUR.4F.G_N_C.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y` |
-| `ecb.curve-aaa` | Euro area par yields, AAA governments | % a year | daily | 2004 | used | `YC/B.U2.EUR.4F.G_N_A.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y` |
-| `ecb.fx` | Reference rates, currency per euro. Fixed at 14:15 in Frankfurt. Not for trading, says the ECB | per euro | daily | 1999 | used | `EXR/D.AUD+BRL+CAD+CHF+CNY+CZK+DKK+GBP+HKD+HUF+IDR+ILS+INR+ISK+JPY+KRW+MXN+MYR+NOK+NZD+PHP+PLN+RON+SEK+SGD+THB+TRY+USD+ZAR.EUR.SP00.A` |
-| `ecb.deposit-rate` | Deposit facility rate | % a year | daily | 1999 | ready, not used yet | `FM/D.U2.EUR.4F.KR.DFR.LEV` |
-| `ecb.refinancing-rate` | Main refinancing rate | % a year | daily | 1999 | ready, not used yet | `FM/D.U2.EUR.4F.KR.MRR_FR.LEV` |
+| `ecb.curve-all` | Euro area par yields, all governments. Government bonds | % a year | daily | 2004 | used | `YC/B.U2.EUR.4F.G_N_C.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y` |
+| `ecb.curve-aaa` | Euro area par yields, AAA governments. Government bonds | % a year | daily | 2004 | used | `YC/B.U2.EUR.4F.G_N_A.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y` |
+| `ecb.fx` | Reference rates, currency per euro. Exchange rate. Fixed at 14:15 in Frankfurt. Not for trading, says the ECB | per euro | daily | 1999 | used | `EXR/D.AUD+BRL+CAD+CHF+CNY+CZK+DKK+GBP+HKD+HUF+IDR+ILS+INR+ISK+JPY+KRW+MXN+MYR+NOK+NZD+PHP+PLN+RON+SEK+SGD+THB+TRY+USD+ZAR.EUR.SP00.A` |
+| `ecb.deposit-rate` | Deposit facility rate. Policy rate of the central bank | % a year | daily | 1999 | ready, not used yet | `FM/D.U2.EUR.4F.KR.DFR.LEV` |
+| `ecb.refinancing-rate` | Main refinancing rate. Policy rate of the central bank | % a year | daily | 1999 | ready, not used yet | `FM/D.U2.EUR.4F.KR.MRR_FR.LEV` |
 | `ecb.estr` | Euro short-term rate (€STR) | % a year | daily | 2019 | ready, not used yet | `EST/B.EU000A2X2A25.WT` |
 <!-- end -->
 

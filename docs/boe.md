@@ -27,9 +27,9 @@ curve = feeders.get("boe.curve")  # this month, 1Y ... 40Y
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `boe.curve` | UK zero-coupon yields, 1 to 40 years. Current month only. The archive is a separate file, see the guide | % a year | daily | 2026 | used | `latest-yield-curve-data.zip` |
-| `boe.par-yields` | UK par yields, 5, 10 and 20 years | % a year | daily | 1993 | used | `IUDSNPY=5Y,IUDMNPY=10Y,IUDLNPY=20Y` |
-| `boe.bank-rate` | Bank Rate | % a year | daily | 1975 | ready, not used yet | `IUDBEDR` |
+| `boe.curve` | UK zero-coupon yields, 1 to 40 years. Government bonds. Current month only. The archive is a separate file, see the guide | % a year | daily | 2026 | used | `latest-yield-curve-data.zip` |
+| `boe.par-yields` | UK par yields, 5, 10 and 20 years. Government bonds | % a year | daily | 1993 | used | `IUDSNPY=5Y,IUDMNPY=10Y,IUDLNPY=20Y` |
+| `boe.bank-rate` | Bank Rate. Policy rate of the central bank | % a year | daily | 1975 | ready, not used yet | `IUDBEDR` |
 | `boe.sonia` | SONIA | % a year | daily | 1997 | ready, not used yet | `IUDSOIA` |
 <!-- end -->
 

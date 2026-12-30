@@ -10,9 +10,9 @@ imf.output-gap,Output gap,Growth and income,% of potential GDP,A,1980,IMF.RES/WE
 worldbank.investment,Investment,Growth and income,% of GDP,A,1960,NE.GDI.TOTL.ZS,,missing,used,
 worldbank.savings,Gross savings,Growth and income,% of GDP,A,1960,NY.GNS.ICTR.ZS,,,used,
 worldbank.manufacturing,Manufacturing,Growth and income,% of GDP,A,1960,NV.IND.MANF.ZS,,,used,
-imf.cpi,Consumer prices,Prices and jobs,% over a year,M,1956,IMF.STA/CPI?INDEX_TYPE=CPI&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M,,,used,
-worldbank.cpi,Consumer prices,Prices and jobs,% a year,A,1960,FP.CPI.TOTL.ZG,,,used,
-imf.cpi-outlook,Consumer prices,Prices and jobs,% a year,A,1980,IMF.RES/WEO?INDICATOR=PCPIPCH&FREQUENCY=A,,,used,"Includes IMF projections, up to five years ahead"
+imf.cpi,Consumer prices,Prices and jobs,% over a year,M,1956,IMF.STA/CPI?INDEX_TYPE=CPI&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M,,,used,Inflation
+worldbank.cpi,Consumer prices,Prices and jobs,% a year,A,1960,FP.CPI.TOTL.ZG,,,used,Inflation
+imf.cpi-outlook,Consumer prices,Prices and jobs,% a year,A,1980,IMF.RES/WEO?INDICATOR=PCPIPCH&FREQUENCY=A,,,used,"Inflation. Includes IMF projections, up to five years ahead"
 worldbank.unemployment,Unemployment,Prices and jobs,% of labour force,A,1991,SL.UEM.TOTL.ZS,,,used,"International Labour Organization model, comparable between countries"
 imf.unemployment-outlook,Unemployment,Prices and jobs,% of labour force,A,1980,IMF.RES/WEO?INDICATOR=LUR&FREQUENCY=A,,,used,"National definition. Includes IMF projections, up to five years ahead"
 imf.unemployment,Unemployment,Prices and jobs,% of labour force,M,1950,IMF.STA/LS?INDICATOR=U&TYPE_OF_TRANSFORMATION=PT&FREQUENCY=M,,,used,
@@ -46,13 +46,13 @@ imf.money-market,Money market rate,Rates and markets,% a year,M,1954,IMF.STA/MFS
 imf.deposit,Bank deposit rate,Rates and markets,% a year,M,1953,IMF.STA/MFS_IR?INDICATOR=MFS135_RT_PT_A_PT&FREQUENCY=M,,missing,used,Maturity differs by country
 imf.lending,Bank lending rate,Rates and markets,% a year,M,1950,IMF.STA/MFS_IR?INDICATOR=MFS162_RT_PT_A_PT&FREQUENCY=M,,missing,used,
 worldbank.real-rate,Real lending rate,Rates and markets,% a year,A,1961,FR.INR.RINR,,,used,
-imf.equities,Share price index,Rates and markets,2010 = 100,M,1970,IMF.STA/MFS_FMP?INDICATOR=EQTS&TYPE_OF_TRANSFORMATION=EOP_IX&FREQUENCY=M,,,used,
+imf.equities,Share price index,Rates and markets,2010 = 100,M,1970,IMF.STA/MFS_FMP?INDICATOR=EQTS&TYPE_OF_TRANSFORMATION=EOP_IX&FREQUENCY=M,,,used,Stock index
 worldbank.market-cap,Stock market value,Rates and markets,% of GDP,A,1975,CM.MKT.LCAP.GD.ZS,,,used,
 worldbank.credit,Credit to the private sector,Rates and markets,% of GDP,A,1960,FS.AST.PRVT.GD.ZS,,,used,
 worldbank.money,Broad money,Rates and markets,% of GDP,A,1960,FM.LBL.BMNY.GD.ZS,,,used,
 worldbank.bad-loans,Bad bank loans,Rates and markets,% of loans,A,2000,FB.AST.NPER.ZS,,,used,
-imf.fx,Currency per US dollar average,Currency,local currency,M,1940,IMF.STA/ER?INDICATOR=XDC_USD&TYPE_OF_TRANSFORMATION=PA_RT&FREQUENCY=M,,missing,used,Higher means a weaker currency
-worldbank.fx,Currency per US dollar average,Currency,local currency,A,1960,PA.NUS.FCRF,,,used,Higher means a weaker currency
+imf.fx,Currency per US dollar average,Currency,local currency,M,1940,IMF.STA/ER?INDICATOR=XDC_USD&TYPE_OF_TRANSFORMATION=PA_RT&FREQUENCY=M,,missing,used,Exchange rate. Higher means a weaker currency
+worldbank.fx,Currency per US dollar average,Currency,local currency,A,1960,PA.NUS.FCRF,,,used,Exchange rate. Higher means a weaker currency
 imf.reer,Real effective exchange rate,Currency,2010 = 100,M,1979,IMF.STA/EER?INDICATOR=REER_IX_RY2010_ACW_RCPI&FREQUENCY=M,,missing,used,
 worldbank.reer,Real effective exchange rate,Currency,2010 = 100,A,1979,PX.REX.REER,,,used,
 worldbank.ppp,Purchasing power parity rate,Currency,local currency per international dollar,A,1990,PA.NUS.PPP,,,used,
@@ -61,7 +61,7 @@ worldbank.population,Population,People,people,A,1960,SP.POP.TOTL,,,used,
 worldbank.over-65,Aged 65 and over,People,% of population,A,1960,SP.POP.65UP.TO.ZS,,,used,
 worldbank.life,Life expectancy,People,years,A,1960,SP.DYN.LE00.IN,,,used,
 worldbank.gini,"Income inequality, Gini index",People,0 to 100,A,1963,SI.POV.GINI,,,used,
-imf.cpi-harmonised,"Consumer prices, harmonised index (EU)",Prices and jobs,% over a year,M,1997,IMF.STA/CPI?INDEX_TYPE=HICP&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M,,,used,Use this one for the euro area
+imf.cpi-harmonised,"Consumer prices, harmonised index (EU)",Prices and jobs,% over a year,M,1997,IMF.STA/CPI?INDEX_TYPE=HICP&COICOP_1999=_T&TYPE_OF_TRANSFORMATION=YOY_PCH_PA_PT&FREQUENCY=M,,,used,Inflation. Use this one for the euro area
 imf.reserves-excluding-gold,Currency reserves without gold,Reserves and external debt,US dollars,M,1950,IMF.STA/IL?INDICATOR=RXF11_REVS&UNIT=USD&FREQUENCY=M,,missing,used,
 imf.gdp-capita,GDP per person,Growth and income,US dollars,A,1980,IMF.RES/WEO?INDICATOR=NGDPDPC&FREQUENCY=A,,missing,used,"Includes IMF projections, up to five years ahead"
 imf.gdp-real-quarterly,"Real GDP by quarter, seasonally adjusted",Growth and income,local currency,Q,1950,IMF.STA/QNEA?INDICATOR=B1GQ&PRICE_TYPE=Q&S_ADJUSTMENT=SA&TYPE_OF_TRANSFORMATION=XDC&FREQUENCY=Q,,,used,"A level, so compute growth yourself. Some countries report only the unadjusted figure"
@@ -88,38 +88,38 @@ bis.credit-gap,Credit-to-GDP gap,Money and credit,points of GDP,Q,1957,WS_CREDIT
 bis.debt-service,"Debt service ratio, private sector",Money and credit,% of income,Q,1999,WS_DSR?DSR_BORROWERS=P,,,extra,
 bis.house-prices-real,House prices after inflation,Prices and jobs,2010 = 100,Q,1947,WS_SPP?VALUE=R&UNIT_MEASURE=628,,,extra,
 bis.house-prices,House prices,Prices and jobs,2010 = 100,Q,1927,WS_SPP?VALUE=N&UNIT_MEASURE=628,,,extra,
-bis.cpi,Consumer prices,Prices and jobs,% over a year,M,1914,WS_LONG_CPI?FREQ=M&UNIT_MEASURE=771,,,extra,Long histories
-bis.fx,"Currency per US dollar, daily",Currency,local currency,D,1945,WS_XRU?FREQ=D&COLLECTION=A,CURRENCY,,extra,
+bis.cpi,Consumer prices,Prices and jobs,% over a year,M,1914,WS_LONG_CPI?FREQ=M&UNIT_MEASURE=771,,,extra,Inflation. Long histories
+bis.fx,"Currency per US dollar, daily",Currency,local currency,D,1945,WS_XRU?FREQ=D&COLLECTION=A,CURRENCY,,extra,Exchange rate
 bis.central-bank-assets,Total assets of central banks,Money and credit,% of GDP,Q,1947,WS_CBTA?FREQ=Q&UNIT_MEASURE=XDF_R_B1GQ&TRANSFORMATION=B,,,extra,
 bis.central-bank-assets-usd,Total assets of central banks in dollars,Money and credit,US dollars,M,1945,WS_CBTA?FREQ=M&UNIT_MEASURE=USD&TRANSFORMATION=B,,,extra,"Without the US, which the BIS files under UNIT_MEASURE=XDC"
 bis.global-liquidity-usd,Dollar credit to non-banks outside the US,Money and credit,US dollars,Q,1999,WS_GLI?CURR_DENOM=USD&BORROWERS_SECTOR=N&LENDERS_SECTOR=A&L_POS_TYPE=I&L_INSTR=B&UNIT_MEASURE=USD,,,extra,Area 3P is every country outside the US
-ecb.curve-all,"Euro area par yields, all governments",Government yields,% a year,D,2004,YC/B.U2.EUR.4F.G_N_C.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y,DATA_TYPE_FM,,used,
-ecb.curve-aaa,"Euro area par yields, AAA governments",Government yields,% a year,D,2004,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y,DATA_TYPE_FM,,used,
-ecb.fx,"Reference rates, currency per euro",Currency,per euro,D,1999,EXR/D.AUD+BRL+CAD+CHF+CNY+CZK+DKK+GBP+HKD+HUF+IDR+ILS+INR+ISK+JPY+KRW+MXN+MYR+NOK+NZD+PHP+PLN+RON+SEK+SGD+THB+TRY+USD+ZAR.EUR.SP00.A,CURRENCY,,used,"Fixed at 14:15 in Frankfurt. Not for trading, says the ECB"
-ecb.deposit-rate,Deposit facility rate,Rates and markets,% a year,D,1999,FM/D.U2.EUR.4F.KR.DFR.LEV,,,extra,
-ecb.refinancing-rate,Main refinancing rate,Rates and markets,% a year,D,1999,FM/D.U2.EUR.4F.KR.MRR_FR.LEV,,,extra,
+ecb.curve-all,"Euro area par yields, all governments",Government yields,% a year,D,2004,YC/B.U2.EUR.4F.G_N_C.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y,DATA_TYPE_FM,,used,Government bonds
+ecb.curve-aaa,"Euro area par yields, AAA governments",Government yields,% a year,D,2004,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.PY_1Y+PY_2Y+PY_3Y+PY_5Y+PY_7Y+PY_10Y+PY_15Y+PY_20Y+PY_30Y,DATA_TYPE_FM,,used,Government bonds
+ecb.fx,"Reference rates, currency per euro",Currency,per euro,D,1999,EXR/D.AUD+BRL+CAD+CHF+CNY+CZK+DKK+GBP+HKD+HUF+IDR+ILS+INR+ISK+JPY+KRW+MXN+MYR+NOK+NZD+PHP+PLN+RON+SEK+SGD+THB+TRY+USD+ZAR.EUR.SP00.A,CURRENCY,,used,"Exchange rate. Fixed at 14:15 in Frankfurt. Not for trading, says the ECB"
+ecb.deposit-rate,Deposit facility rate,Rates and markets,% a year,D,1999,FM/D.U2.EUR.4F.KR.DFR.LEV,,,extra,Policy rate of the central bank
+ecb.refinancing-rate,Main refinancing rate,Rates and markets,% a year,D,1999,FM/D.U2.EUR.4F.KR.MRR_FR.LEV,,,extra,Policy rate of the central bank
 ecb.estr,Euro short-term rate (€STR),Rates and markets,% a year,D,2019,EST/B.EU000A2X2A25.WT,,,extra,
-bundesbank.curve,German zero-coupon yields,Government yields,% a year,D,1997,BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R01XX+R02XX+R03XX+R05XX+R07XX+R10XX+R15XX+R20XX+R30XX.R.A.A._Z._Z.A,BBK_SEIS_MATURITY,,used,
+bundesbank.curve,German zero-coupon yields,Government yields,% a year,D,1997,BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R01XX+R02XX+R03XX+R05XX+R07XX+R10XX+R15XX+R20XX+R30XX.R.A.A._Z._Z.A,BBK_SEIS_MATURITY,,used,Government bonds
 bundesbank.benchmark-2y,"German benchmark bond, 2 years",Government yields,% a year,D,2014,BBSSY/D.REN.EUR.A610.000000WT0202.A,,,used,
 bundesbank.benchmark-5y,"German benchmark bond, 5 years",Government yields,% a year,D,2006,BBSSY/D.REN.EUR.A620.000000WT0505.A,,,used,
 bundesbank.benchmark-10y,"German benchmark bond, 10 years",Government yields,% a year,D,2001,BBSSY/D.REN.EUR.A630.000000WT1010.A,,,used,
 bundesbank.benchmark-30y,"German benchmark bond, 30 years",Government yields,% a year,D,1993,BBSSY/D.REN.EUR.A640.000000WT3030.A,,,used,
-treasury.curve,US par yields,Government yields,% a year,D,1990,daily_treasury_yield_curve,,,used,One request for each year. Since 1990
-treasury.curve-real,US par yields after inflation,Government yields,% a year,D,2003,daily_treasury_real_yield_curve,,,used,One request for each year. Since 2003
+treasury.curve,US par yields,Government yields,% a year,D,1990,daily_treasury_yield_curve,,,used,Government bonds. One request for each year. Since 1990
+treasury.curve-real,US par yields after inflation,Government yields,% a year,D,2003,daily_treasury_real_yield_curve,,,used,Government bonds. One request for each year. Since 2003
 treasury.bills,"US Treasury bills, coupon equivalent",Government yields,% a year,D,2002,daily_treasury_bill_rates,,,extra,One request for each year. Since 2002
-boe.curve,"UK zero-coupon yields, 1 to 40 years",Government yields,% a year,D,2026,latest-yield-curve-data.zip,,,used,"Current month only. The archive is a separate file, see the guide"
-boe.par-yields,"UK par yields, 5, 10 and 20 years",Government yields,% a year,D,1993,"IUDSNPY=5Y,IUDMNPY=10Y,IUDLNPY=20Y",,,used,
-boe.bank-rate,Bank Rate,Rates and markets,% a year,D,1975,IUDBEDR,,,extra,
+boe.curve,"UK zero-coupon yields, 1 to 40 years",Government yields,% a year,D,2026,latest-yield-curve-data.zip,,,used,"Government bonds. Current month only. The archive is a separate file, see the guide"
+boe.par-yields,"UK par yields, 5, 10 and 20 years",Government yields,% a year,D,1993,"IUDSNPY=5Y,IUDMNPY=10Y,IUDLNPY=20Y",,,used,Government bonds
+boe.bank-rate,Bank Rate,Rates and markets,% a year,D,1975,IUDBEDR,,,extra,Policy rate of the central bank
 boe.sonia,SONIA,Rates and markets,% a year,D,1997,IUDSOIA,,,extra,
-mof.curve,"Japanese par yields, 1 to 40 years",Government yields,% a year,D,1974,jgbcme,,,used,Since 1974
-rba.curve,"Australian yields, 2, 3, 5 and 10 years",Government yields,% a year,D,2013,f2-data.csv,FCMYGBAG{}D,,used,Published once a week
-snb.yield-10y,Swiss 10-year zero-coupon yield,Government yields,% a year,D,2025,interestRates.xlsx,,,used,About the last year only. NOT for work: see the guide
+mof.curve,"Japanese par yields, 1 to 40 years",Government yields,% a year,D,1974,jgbcme,,,used,Government bonds. Since 1974
+rba.curve,"Australian yields, 2, 3, 5 and 10 years",Government yields,% a year,D,2013,f2-data.csv,FCMYGBAG{}D,,used,Government bonds. Published once a week
+snb.yield-10y,Swiss 10-year zero-coupon yield,Government yields,% a year,D,2025,interestRates.xlsx,,,used,Government bonds. About the last year only. NOT for work: see the guide
 tesouro.yield-10y,Brazilian fixed-rate bond closest to ten years,Government yields,% a year,D,2004,precotaxatesourodireto.csv,,,used,"The bond changes about every two years, and the yield can jump that day"
-oecd.yield-10y,10-year government yield,Government yields,% a year,M,1953,"OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IRLT.PA.....",,,used,Brazil is left out: its figure is not a market yield
+oecd.yield-10y,10-year government yield,Government yields,% a year,M,1953,"OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IRLT.PA.....",,,used,Government bonds. Brazil is left out: its figure is not a market yield
 oecd.rate-3m,Three-month rate between banks,Rates and markets,% a year,M,1956,"OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IR3TIB.PA.....",,,used,
 oecd.rate-overnight,Overnight rate between banks,Rates and markets,% a year,M,1954,"OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IRSTCI.PA.....",,,used,
 oecd.leading-indicator,Composite leading indicator,Growth and income,100 = trend,M,1955,"OECD.SDD.STES,DSD_STES@DF_CLI,4.1/AUS+BRA+CAN+CHN+DEU+ESP+FRA+GBR+IDN+IND+ITA+JPN+KOR+MEX+TUR+USA+ZAF.M.LI...AA...H",,,used,The whole history is revised every month
-cftc.legacy,"Positions in two groups, since 1986",Trader positions,contracts,W,1986,6dca-aqww,,,used,
-cftc.disaggregated,"Positions in commodities by type of trader, since 2006",Trader positions,contracts,W,2006,72hh-3qpy,,,used,
-cftc.financial,"Positions in index, rate and currency futures by type of trader, since 2006",Trader positions,contracts,W,2006,gpe5-46if,,,used,
+cftc.legacy,"Positions in two groups, since 1986",Trader positions,contracts,W,1986,6dca-aqww,,,used,"Futures positioning, Commitments of Traders (COT)"
+cftc.disaggregated,"Positions in commodities by type of trader, since 2006",Trader positions,contracts,W,2006,72hh-3qpy,,,used,"Futures positioning, Commitments of Traders (COT)"
+cftc.financial,"Positions in index, rate and currency futures by type of trader, since 2006",Trader positions,contracts,W,2006,gpe5-46if,,,used,"Futures positioning, Commitments of Traders (COT)"
 yahoo.prices,Daily prices of any Yahoo symbol,Prices,currency of the symbol,D,,history,,,used,NOT for work: Yahoo forbids automated and commercial use. Needs yfinance

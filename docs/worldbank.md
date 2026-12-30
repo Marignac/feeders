@@ -35,7 +35,7 @@ prices = feeders.get("worldbank.commodities", start="2020-01-01")  # item = the 
 | `worldbank.investment` | Investment | % of GDP | yearly | 1960 | used | `NE.GDI.TOTL.ZS` |
 | `worldbank.savings` | Gross savings | % of GDP | yearly | 1960 | used | `NY.GNS.ICTR.ZS` |
 | `worldbank.manufacturing` | Manufacturing | % of GDP | yearly | 1960 | used | `NV.IND.MANF.ZS` |
-| `worldbank.cpi` | Consumer prices | % a year | yearly | 1960 | used | `FP.CPI.TOTL.ZG` |
+| `worldbank.cpi` | Consumer prices. Inflation | % a year | yearly | 1960 | used | `FP.CPI.TOTL.ZG` |
 | `worldbank.unemployment` | Unemployment. International Labour Organization model, comparable between countries | % of labour force | yearly | 1991 | used | `SL.UEM.TOTL.ZS` |
 | `worldbank.budget-central` | Budget balance, central government. More countries, narrower definition | % of GDP | yearly | 1972 | used | `GC.NLD.TOTL.GD.ZS` |
 | `worldbank.debt-central` | Debt, central government. More countries, narrower definition | % of GDP | yearly | 1970 | used | `GC.DOD.TOTL.GD.ZS` |
@@ -57,7 +57,7 @@ prices = feeders.get("worldbank.commodities", start="2020-01-01")  # item = the 
 | `worldbank.credit` | Credit to the private sector | % of GDP | yearly | 1960 | used | `FS.AST.PRVT.GD.ZS` |
 | `worldbank.money` | Broad money | % of GDP | yearly | 1960 | used | `FM.LBL.BMNY.GD.ZS` |
 | `worldbank.bad-loans` | Bad bank loans | % of loans | yearly | 2000 | used | `FB.AST.NPER.ZS` |
-| `worldbank.fx` | Currency per US dollar average. Higher means a weaker currency | local currency | yearly | 1960 | used | `PA.NUS.FCRF` |
+| `worldbank.fx` | Currency per US dollar average. Exchange rate. Higher means a weaker currency | local currency | yearly | 1960 | used | `PA.NUS.FCRF` |
 | `worldbank.reer` | Real effective exchange rate | 2010 = 100 | yearly | 1979 | used | `PX.REX.REER` |
 | `worldbank.ppp` | Purchasing power parity rate | local currency per international dollar | yearly | 1990 | used | `PA.NUS.PPP` |
 | `worldbank.population` | Population | people | yearly | 1960 | used | `SP.POP.TOTL` |

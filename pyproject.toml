@@ -19,7 +19,7 @@ dev = ["pytest", "ruff"]
 packages = ["feeders", "feeders.sources"]
 
 [tool.setuptools.package-data]
-feeders = ["*.csv"]
+feeders = ["*.csv", "*.md"]
 
 [tool.ruff]
 line-length = 100

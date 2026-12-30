@@ -27,7 +27,7 @@ cycle = feeders.get("oecd.leading-indicator", ["USA", "DEU"])
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `oecd.yield-10y` | 10-year government yield. Brazil is left out: its figure is not a market yield | % a year | monthly | 1953 | used | `OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IRLT.PA.....` |
+| `oecd.yield-10y` | 10-year government yield. Government bonds. Brazil is left out: its figure is not a market yield | % a year | monthly | 1953 | used | `OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IRLT.PA.....` |
 | `oecd.rate-3m` | Three-month rate between banks | % a year | monthly | 1956 | used | `OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IR3TIB.PA.....` |
 | `oecd.rate-overnight` | Overnight rate between banks | % a year | monthly | 1954 | used | `OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/.M.IRSTCI.PA.....` |
 | `oecd.leading-indicator` | Composite leading indicator. The whole history is revised every month | 100 = trend | monthly | 1955 | used | `OECD.SDD.STES,DSD_STES@DF_CLI,4.1/AUS+BRA+CAN+CHN+DEU+ESP+FRA+GBR+IDN+IND+ITA+JPN+KOR+MEX+TUR+USA+ZAF.M.LI...AA...H` |

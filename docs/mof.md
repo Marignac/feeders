@@ -25,7 +25,7 @@ curve = feeders.get("mof.curve", start="2020-01-01")  # item = 1Y ... 40Y
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mof.curve` | Japanese par yields, 1 to 40 years. Since 1974 | % a year | daily | 1974 | used | `jgbcme` |
+| `mof.curve` | Japanese par yields, 1 to 40 years. Government bonds. Since 1974 | % a year | daily | 1974 | used | `jgbcme` |
 <!-- end -->
 
 ## What else could be called

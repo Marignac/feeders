@@ -26,7 +26,7 @@ bund = feeders.get("bundesbank.benchmark-10y", start="2026-01-01")
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `bundesbank.curve` | German zero-coupon yields | % a year | daily | 1997 | used | `BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R01XX+R02XX+R03XX+R05XX+R07XX+R10XX+R15XX+R20XX+R30XX.R.A.A._Z._Z.A` |
+| `bundesbank.curve` | German zero-coupon yields. Government bonds | % a year | daily | 1997 | used | `BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R01XX+R02XX+R03XX+R05XX+R07XX+R10XX+R15XX+R20XX+R30XX.R.A.A._Z._Z.A` |
 | `bundesbank.benchmark-2y` | German benchmark bond, 2 years | % a year | daily | 2014 | used | `BBSSY/D.REN.EUR.A610.000000WT0202.A` |
 | `bundesbank.benchmark-5y` | German benchmark bond, 5 years | % a year | daily | 2006 | used | `BBSSY/D.REN.EUR.A620.000000WT0505.A` |
 | `bundesbank.benchmark-10y` | German benchmark bond, 10 years | % a year | daily | 2001 | used | `BBSSY/D.REN.EUR.A630.000000WT1010.A` |
