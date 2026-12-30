@@ -14,13 +14,15 @@ feeders.frame(rows)  # a pandas table, if pandas is installed
 feeders.credit("bis.reer")  # the line to print under the chart
 ```
 
+> **Before you use it at work:** the IMF needs permission first (copyright@imf.org). The Swiss National Bank (SNB) and Yahoo modules are not for use at work. [Details, and what to use instead](docs/TERMS.md).
+
 ## Put it into a project
 
 1. On this page press the green **Code** button, then **Download ZIP**, and unpack it.
 2. Copy the inner folder **`feeders`** (the one with `catalogue.csv` in it) next to your own script.
 3. `import feeders` works. That is all.
 
-With git you can also run `python -m pip install git+https://github.com/Marignac/feeders`. The repository is private, so your computer has to be signed in to GitHub.
+With git you can also run `python -m pip install git+https://github.com/Marignac/feeders`. While the repository is private, your computer has to be signed in to a GitHub account that has access.
 
 **On a company computer:** the proxy set in Windows is used by itself. If IT blocks a site, ask them to allow the hosts listed at the top of [`feeders/web.py`](feeders/web.py). If you need pandas in a virtual environment, keep that environment on the local disk (`C:\...`), not in SharePoint or OneDrive.
 
@@ -77,5 +79,6 @@ To add a series for good, add a line to [`feeders/catalogue.csv`](feeders/catalo
 
 - Downloads are kept in memory for ten minutes within one program. Nothing is written to disk unless you call `save`.
 - Data does not belong in this repository, only code.
-- FRED is left out because its terms forbid storage. There is no Bloomberg connection.
+- FRED is left out because its terms forbid storage.
 - The check of all ready series except Yahoo passed on 2026-12-29. Sources change their files without notice, so run `python -m feeders check` when something looks wrong.
+- The list of Yahoo symbols began with FinanceDatabase, under the MIT licence: [notice](THIRD_PARTY_NOTICES.md).
