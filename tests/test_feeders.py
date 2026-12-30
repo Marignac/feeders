@@ -151,6 +151,22 @@ def test_the_catalogue_is_sound():
     assert {t.work for t in feeders.TERMS.values()} == {"yes", "ask", "no"}
 
 
+@pytest.mark.parametrize(
+    ("words", "name"),
+    [
+        ("inflation", "bis.cpi"),
+        ("exchange rate", "bis.fx"),
+        ("government bond", "treasury.curve"),
+        ("policy rate", "boe.bank-rate"),
+        ("positioning", "cftc.financial"),
+        ("stock", "imf.equities"),
+        ("oil", "worldbank.commodities"),
+    ],
+)
+def test_search_finds_series_by_everyday_words(words, name):
+    assert name in {s.id for s in feeders.search(words)}
+
+
 def test_the_guides_show_the_present_catalogue():
     command = [sys.executable, str(ROOT / "scripts/update_docs.py"), "--check"]
     assert subprocess.run(command, capture_output=True).returncode == 0

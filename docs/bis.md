@@ -44,8 +44,8 @@ credit = feeders.get("bis.credit-private", ["CHE"])
 | `bis.debt-service` | Debt service ratio, private sector | % of income | quarterly | 1999 | ready, not used yet | `WS_DSR?DSR_BORROWERS=P` |
 | `bis.house-prices-real` | House prices after inflation | 2010 = 100 | quarterly | 1947 | ready, not used yet | `WS_SPP?VALUE=R&UNIT_MEASURE=628` |
 | `bis.house-prices` | House prices | 2010 = 100 | quarterly | 1927 | ready, not used yet | `WS_SPP?VALUE=N&UNIT_MEASURE=628` |
-| `bis.cpi` | Consumer prices. Long histories | % over a year | monthly | 1914 | ready, not used yet | `WS_LONG_CPI?FREQ=M&UNIT_MEASURE=771` |
-| `bis.fx` | Currency per US dollar, daily | local currency | daily | 1945 | ready, not used yet | `WS_XRU?FREQ=D&COLLECTION=A` |
+| `bis.cpi` | Consumer prices. Inflation. Long histories | % over a year | monthly | 1914 | ready, not used yet | `WS_LONG_CPI?FREQ=M&UNIT_MEASURE=771` |
+| `bis.fx` | Currency per US dollar, daily. Exchange rate | local currency | daily | 1945 | ready, not used yet | `WS_XRU?FREQ=D&COLLECTION=A` |
 | `bis.central-bank-assets` | Total assets of central banks | % of GDP | quarterly | 1947 | ready, not used yet | `WS_CBTA?FREQ=Q&UNIT_MEASURE=XDF_R_B1GQ&TRANSFORMATION=B` |
 | `bis.central-bank-assets-usd` | Total assets of central banks in dollars. Without the US, which the BIS files under UNIT_MEASURE=XDC | US dollars | monthly | 1945 | ready, not used yet | `WS_CBTA?FREQ=M&UNIT_MEASURE=USD&TRANSFORMATION=B` |
 | `bis.global-liquidity-usd` | Dollar credit to non-banks outside the US. Area 3P is every country outside the US | US dollars | quarterly | 1999 | ready, not used yet | `WS_GLI?CURR_DENOM=USD&BORROWERS_SECTOR=N&LENDERS_SECTOR=A&L_POS_TYPE=I&L_INSTR=B&UNIT_MEASURE=USD` |

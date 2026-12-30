@@ -22,9 +22,17 @@ feeders.credit("bis.reer")  # the line to print under the chart
 2. Copy the inner folder **`feeders`** (the one with `catalogue.csv` in it) next to your own script.
 3. `import feeders` works. That is all.
 
-With git you can also run `python -m pip install git+https://github.com/Marignac/feeders`. While the repository is private, your computer has to be signed in to a GitHub account that has access.
+With git you can also run `python -m pip install git+https://github.com/Marignac/feeders`.
 
 **On a company computer:** the proxy set in Windows is used by itself. If IT blocks a site, ask them to allow the hosts listed at the top of [`feeders/web.py`](feeders/web.py). If you need pandas in a virtual environment, keep that environment on the local disk (`C:\...`), not in SharePoint or OneDrive.
+
+## Use it with an AI coding tool
+
+The instructions are in [`feeders/AGENTS.md`](feeders/AGENTS.md), inside the folder you copy. Tools do not always look there by themselves, so add this line to the `AGENTS.md` or `CLAUDE.md` at the top of your own project, or paste it into the chat:
+
+```text
+For macro and market data, use the feeders library. Read feeders/AGENTS.md first, or https://github.com/Marignac/feeders/blob/main/feeders/AGENTS.md. This project is for: [work / personal].
+```
 
 ## The sources
 

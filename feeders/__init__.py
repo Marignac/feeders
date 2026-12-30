@@ -3,7 +3,8 @@
     import feeders
     rows = feeders.get("bis.reer", ["CHE", "USA"], start="2020-01-01")
 
-README.md has the rest.
+AGENTS.md in this folder has short instructions, also for AI coding tools. The guides are at
+https://github.com/Marignac/feeders
 """
 
 from __future__ import annotations

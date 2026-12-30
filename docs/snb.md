@@ -27,7 +27,7 @@ swiss = feeders.get("snb.yield-10y")
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `snb.yield-10y` | Swiss 10-year zero-coupon yield. About the last year only. NOT for work: see the guide | % a year | daily | 2025 | used | `interestRates.xlsx` |
+| `snb.yield-10y` | Swiss 10-year zero-coupon yield. Government bonds. About the last year only. NOT for work: see the guide | % a year | daily | 2025 | used | `interestRates.xlsx` |
 <!-- end -->
 
 ## What else could be called

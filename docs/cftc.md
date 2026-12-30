@@ -35,9 +35,9 @@ The areas are futures markets, 49 of them with short names in [cftc_markets.csv]
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `cftc.legacy` | Positions in two groups, since 1986 | contracts | weekly | 1986 | used | `6dca-aqww` |
-| `cftc.disaggregated` | Positions in commodities by type of trader, since 2006 | contracts | weekly | 2006 | used | `72hh-3qpy` |
-| `cftc.financial` | Positions in index, rate and currency futures by type of trader, since 2006 | contracts | weekly | 2006 | used | `gpe5-46if` |
+| `cftc.legacy` | Positions in two groups, since 1986. Futures positioning, Commitments of Traders (COT) | contracts | weekly | 1986 | used | `6dca-aqww` |
+| `cftc.disaggregated` | Positions in commodities by type of trader, since 2006. Futures positioning, Commitments of Traders (COT) | contracts | weekly | 2006 | used | `72hh-3qpy` |
+| `cftc.financial` | Positions in index, rate and currency futures by type of trader, since 2006. Futures positioning, Commitments of Traders (COT) | contracts | weekly | 2006 | used | `gpe5-46if` |
 <!-- end -->
 
 ## What else could be called

@@ -26,8 +26,8 @@ real = feeders.get("treasury.curve-real", start="2026-01-01")
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `treasury.curve` | US par yields. One request for each year. Since 1990 | % a year | daily | 1990 | used | `daily_treasury_yield_curve` |
-| `treasury.curve-real` | US par yields after inflation. One request for each year. Since 2003 | % a year | daily | 2003 | used | `daily_treasury_real_yield_curve` |
+| `treasury.curve` | US par yields. Government bonds. One request for each year. Since 1990 | % a year | daily | 1990 | used | `daily_treasury_yield_curve` |
+| `treasury.curve-real` | US par yields after inflation. Government bonds. One request for each year. Since 2003 | % a year | daily | 2003 | used | `daily_treasury_real_yield_curve` |
 | `treasury.bills` | US Treasury bills, coupon equivalent. One request for each year. Since 2002 | % a year | daily | 2002 | ready, not used yet | `daily_treasury_bill_rates` |
 <!-- end -->
 

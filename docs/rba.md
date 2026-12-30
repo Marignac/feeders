@@ -25,7 +25,7 @@ curve = feeders.get("rba.curve", start="2020-01-01")  # item = 2Y, 3Y, 5Y, 10Y
 <!-- series -->
 | Call it as | What | Unit | How often | Since | Status | Code at the source |
 | --- | --- | --- | --- | --- | --- | --- |
-| `rba.curve` | Australian yields, 2, 3, 5 and 10 years. Published once a week | % a year | daily | 2013 | used | `f2-data.csv` |
+| `rba.curve` | Australian yields, 2, 3, 5 and 10 years. Government bonds. Published once a week | % a year | daily | 2013 | used | `f2-data.csv` |
 <!-- end -->
 
 ## What else could be called
