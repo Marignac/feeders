@@ -67,7 +67,7 @@ prices = feeders.get("worldbank.commodities", start="2020-01-01")  # item = the 
 | `worldbank.fdi-net` | Foreign direct investment, net. Positive means that money leaves the country | US dollars | yearly | 1960 | used | `BN.KLT.DINV.CD` |
 | `worldbank.unemployment-national` | Unemployment, national definition | % of labour force | yearly | 1960 | used | `SL.UEM.TOTL.NE.ZS` |
 | `worldbank.external-debt-quarterly` | External debt as each country reports it. Quarterly External Debt Statistics. Includes high-income countries that report | US dollars | quarterly | 1998 | used | `DT.DOD.DECT.CD.AR.US@22` |
-| `worldbank.commodities` | Commodity prices, the Pink Sheet, about 70 series. Monthly averages. Never compute trading returns from them | see item | monthly | 1960 | used | `pink-sheet` |
+| `worldbank.commodities` | Commodity prices, the Pink Sheet, about 70 series. Oil and gas and metals and grains. Monthly averages. Never compute trading returns from them | see item | monthly | 1960 | used | `pink-sheet` |
 <!-- end -->
 
 ## What else could be called

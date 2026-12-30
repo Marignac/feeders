@@ -160,6 +160,7 @@ def test_the_catalogue_is_sound():
         ("policy rate", "boe.bank-rate"),
         ("positioning", "cftc.financial"),
         ("stock", "imf.equities"),
+        ("oil", "worldbank.commodities"),
     ],
 )
 def test_search_finds_series_by_everyday_words(words, name):

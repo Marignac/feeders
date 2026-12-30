@@ -61,7 +61,7 @@ You have to name the countries. The IMF forbids bulk downloads without permissio
 | `imf.gdp-real-quarterly-unadjusted` | Real GDP by quarter, not seasonally adjusted. Compare only with the same quarter a year before | local currency | quarterly | 1991 | used | `IMF.STA/QNEA?INDICATOR=B1GQ&PRICE_TYPE=Q&S_ADJUSTMENT=NSA&TYPE_OF_TRANSFORMATION=XDC&FREQUENCY=Q` |
 | `imf.imports-partner` | Goods imports from the world, by partner statistics. Includes freight and insurance | US dollars | monthly | 1960 | used | `IMF.STA/IMTS?INDICATOR=MG_CIF_USD&COUNTERPART_COUNTRY=G001&FREQUENCY=M` |
 | `imf.exports-mirror` | Goods the world reports buying from a country. The buyers' figures with freight, not the country's own exports | US dollars | monthly | 1960 | used | `IMF.STA/IMTS?INDICATOR=MG_CIF_USD&COUNTRY=G001&FREQUENCY=M` |
-| `imf.commodities` | Commodity prices: copper, aluminium, iron ore, Brent, WTI, gold. Monthly averages. Never compute trading returns from them. Units differ by commodity | US dollars | monthly | 1992 | used | `IMF.RES/PCPS?COUNTRY=G001&INDICATOR=PCOPP,PALUM,PIORECR,POILBRE,POILWTI,PGOLD&DATA_TRANSFORMATION=USD&FREQUENCY=M` |
+| `imf.commodities` | Commodity prices: copper, aluminium, iron ore, Brent, WTI, gold. Oil and metals. Monthly averages. Never compute trading returns from them. Units differ by commodity | US dollars | monthly | 1992 | used | `IMF.RES/PCPS?COUNTRY=G001&INDICATOR=PCOPP,PALUM,PIORECR,POILBRE,POILWTI,PGOLD&DATA_TRANSFORMATION=USD&FREQUENCY=M` |
 <!-- end -->
 
 ## What else could be called
